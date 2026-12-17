@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Repo Manifest Schema",
+  "type": "object",
+  "required": ["version", "generated_by", "files"],
+  "properties": {
+    "version": { "type": "integer", "const": 1 },
+    "generated_by": { "type": "string" },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "type"],
+        "properties": {
+          "path": { "type": "string" },
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "type": { "type": "string" },
+          "domain": { "type": "string" },
+          "layer": { "type": "string" },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "related": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

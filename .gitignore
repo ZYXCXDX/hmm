@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+*.log
+.env
+.env.*
+!.env.example
+workspace/*
+!workspace/.gitkeep
+_meta/orchestration/evals/reports/*
+!_meta/orchestration/evals/reports/.gitkeep

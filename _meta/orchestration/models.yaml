@@ -1,0 +1,34 @@
+version: 1
+updated_at: "2025-01-01"
+
+providers:
+  - id: anthropic
+    label: Anthropic
+    models:
+      - { id: claude-opus-4-5, tier: A, context: 200000, cost_band: high, latency_band: slow }
+      - { id: claude-sonnet-4-5, tier: A, tier_fallback: B, context: 200000, cost_band: medium, latency_band: medium }
+      - { id: claude-haiku-4-5, tier: C, tier_fallback: B, context: 200000, cost_band: low, latency_band: fast }
+
+  - id: openai
+    label: OpenAI
+    models:
+      - { id: gpt-5, tier: A, context: 200000, cost_band: high, latency_band: slow }
+      - { id: gpt-4o, tier: A, tier_fallback: B, context: 128000, cost_band: medium, latency_band: medium }
+      - { id: gpt-4o-mini, tier: C, tier_fallback: B, context: 128000, cost_band: low, latency_band: fast }
+
+  - id: google
+    label: Google
+    models:
+      - { id: gemini-2.5-pro, tier: A, context: 1000000, cost_band: medium, latency_band: medium }
+      - { id: gemini-2.5-flash, tier: B, tier_fallback: C, context: 1000000, cost_band: low, latency_band: fast }
+
+  - id: deepseek
+    label: DeepSeek
+    models:
+      - { id: deepseek-r1, tier: A, context: 64000, cost_band: low, latency_band: medium }
+      - { id: deepseek-chat, tier: B, context: 64000, cost_band: low, latency_band: fast }
+
+selection:
+  tier_a_preferred: [claude-opus-4-5, gpt-5, gemini-2.5-pro, deepseek-r1]
+  tier_b_preferred: [claude-sonnet-4-5, gpt-4o, deepseek-chat, gemini-2.5-flash]
+  tier_c_preferred: [claude-haiku-4-5, gpt-4o-mini, gemini-2.5-flash]

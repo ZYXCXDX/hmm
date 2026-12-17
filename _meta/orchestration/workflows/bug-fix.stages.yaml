@@ -1,0 +1,9 @@
+version: 1
+workflow: bug-fix
+stages:
+  - { id: triage,     role: orchestrator,           tier: A }
+  - { id: debug,      role: debugger,               tier: A }
+  - { id: fix,        role: debugger,               tier: A }
+  - { id: review,     role: code-reviewer,          tier: A }
+  - { id: verify,     role: integration-test-writer,tier: B }
+  - { id: release,    role: release-manager,        tier: B }

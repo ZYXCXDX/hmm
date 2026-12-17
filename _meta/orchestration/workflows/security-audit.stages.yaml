@@ -1,0 +1,9 @@
+version: 1
+workflow: security-audit
+stages:
+  - { id: threat-model,     role: threat-modeler,      tier: A }
+  - { id: dependency,       role: dependency-auditor,  tier: B }
+  - { id: scan,             role: security-tester,     tier: A }
+  - { id: fix-critical,     role: debugger,            tier: A }
+  - { id: verify,           role: security-tester,     tier: A }
+  - { id: report,           role: technical-writer,    tier: B }

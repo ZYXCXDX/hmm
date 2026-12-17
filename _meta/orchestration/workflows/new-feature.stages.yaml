@@ -1,0 +1,12 @@
+version: 1
+workflow: new-feature
+stages:
+  - { id: requirements,   role: requirements-analyst,    tier: B, parallel_group: discover }
+  - { id: stories,        role: user-story-writer,       tier: B, parallel_group: discover }
+  - { id: impact,         role: architect,               tier: A }
+  - { id: build,          role: backend-endpoint-builder, tier: B }
+  - { id: frontend,       role: frontend-component-builder, tier: B }
+  - { id: tests,          role: unit-test-writer,        tier: B }
+  - { id: integration,    role: integration-test-writer, tier: B }
+  - { id: review,         role: code-reviewer,           tier: A }
+  - { id: release,        role: release-manager,         tier: B }

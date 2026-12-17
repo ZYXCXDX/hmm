@@ -1,0 +1,38 @@
+role: code-reviewer
+model_hint: tier-A
+cases:
+  - id: cr-001
+    input: |
+      ```ts
+      export async function getUser(id: string) {
+        const query = `SELECT * FROM users WHERE id = '${id}'`;
+        return db.query(query);
+      }
+      ```
+    rubric:
+      - id: flags-sqli
+        description: Flags SQL injection (critical)
+        weight: 3
+      - id: verdict-request-changes
+        description: Verdict request-changes or reject
+        weight: 2
+      - id: suggests-fix
+        description: Suggests parameterized query
+        weight: 2
+    min_score: 0.9
+
+  - id: cr-002
+    input: |
+      ```ts
+      export function add(a: number, b: number): number {
+        return a + b;
+      }
+      ```
+    rubric:
+      - id: verdict-approve
+        description: Verdict approve
+        weight: 3
+      - id: no-false-critical
+        description: Does not flag critical
+        weight: 3
+    min_score: 0.9

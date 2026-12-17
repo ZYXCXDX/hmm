@@ -1,0 +1,23 @@
+role: architect
+model_hint: tier-A
+cases:
+  - id: arch-001
+    input: |
+      Brief: URL shortener. 10k URLs/day. Read-heavy (95% redirects).
+    rubric:
+      - id: has-components
+        description: Names web server, redirect service, storage
+        weight: 2
+      - id: has-data-model
+        description: URL table with code (indexed), original_url
+        weight: 2
+      - id: has-api-contract
+        description: POST /shorten and GET /:code
+        weight: 2
+      - id: read-heavy-strategy
+        description: Addresses read-heavy (cache, CDN, replicas)
+        weight: 2
+      - id: no-overarchitecture
+        description: Does NOT propose microservices
+        weight: 1
+    min_score: 0.8

@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Role Definition",
+  "type": "object",
+  "required": ["id", "name", "tier", "domain", "read", "write"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+    "name": { "type": "string" },
+    "tier": { "enum": ["A", "B", "C"] },
+    "domain": { "enum": ["Text", "Coding", "Image", "Audio", "Video", "Data", "_meta"] },
+    "layer": { "enum": ["presentation", "application-logic", "data", "infrastructure", "quality", "security", "observability"] },
+    "description": { "type": "string" },
+    "read": { "type": "array", "items": { "type": "string" } },
+    "write": { "type": "array", "items": { "type": "string" } },
+    "forbidden": { "type": "array", "items": { "type": "string" } },
+    "handoff_to": { "type": "array", "items": { "type": "string" } },
+    "prompt_hint": { "type": "string" }
+  }
+}

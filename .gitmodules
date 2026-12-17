@@ -1,0 +1,3 @@
+[submodule "Coding/Applications/Tools-CLI/CLI-Anything"]
+    path = Coding/Applications/Tools-CLI/CLI-Anything
+    url = https://github.com/HKUDS/CLI-Anything

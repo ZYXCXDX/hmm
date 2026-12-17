@@ -1,0 +1,37 @@
+version: 1
+workflow: new-project
+stages:
+  - { id: discovery,            role: requirements-analyst,       tier: B, parallel_group: discover }
+  - { id: stories,              role: user-story-writer,          tier: B, parallel_group: discover }
+  - { id: nfr,                  role: nfr-analyst,                tier: A, parallel_group: discover }
+  - { id: architecture,         role: architect,                  tier: A }
+  - { id: threat-model,         role: threat-modeler,             tier: A }
+  - { id: tech-stack,           role: tech-lead,                  tier: A }
+  - { id: ui-design,            role: ui-designer,                tier: B, parallel_group: design }
+  - { id: design-system,        role: design-system-keeper,       tier: A, parallel_group: design }
+  - { id: schema,               role: schema-designer,            tier: B }
+  - { id: migration,            role: migration-writer,           tier: B }
+  - { id: backend-auth,         role: backend-auth-builder,       tier: B, parallel_group: backend }
+  - { id: backend-endpoint,     role: backend-endpoint-builder,   tier: B, parallel_group: backend }
+  - { id: backend-logic,        role: backend-logic-builder,      tier: B, parallel_group: backend }
+  - { id: backend-integration,  role: backend-integration-builder,tier: B, parallel_group: backend }
+  - { id: frontend-components,  role: frontend-component-builder, tier: B, parallel_group: frontend }
+  - { id: frontend-state,       role: frontend-state-builder,     tier: B, parallel_group: frontend }
+  - { id: frontend-routing,     role: frontend-routing-builder,   tier: B, parallel_group: frontend }
+  - { id: frontend-styling,     role: frontend-styling-builder,   tier: B, parallel_group: frontend }
+  - { id: accessibility,        role: accessibility-specialist,   tier: A }
+  - { id: container,            role: container-builder,          tier: B, parallel_group: infra }
+  - { id: env-config,           role: env-config-builder,         tier: C, parallel_group: infra }
+  - { id: secret-manager,       role: secret-manager,             tier: C, parallel_group: infra }
+  - { id: iac,                  role: iac-builder,                tier: B, parallel_group: infra }
+  - { id: ci-cd,                role: ci-cd-builder,              tier: B, parallel_group: infra }
+  - { id: observability,        role: observability-builder,      tier: B, parallel_group: infra }
+  - { id: unit-tests,           role: unit-test-writer,           tier: B, parallel_group: test }
+  - { id: integration-tests,    role: integration-test-writer,    tier: B, parallel_group: test }
+  - { id: e2e-tests,            role: e2e-test-writer,            tier: B, parallel_group: test }
+  - { id: security-tests,       role: security-tester,            tier: A, parallel_group: test }
+  - { id: performance-tests,    role: performance-tester,         tier: A, parallel_group: test }
+  - { id: code-review,          role: code-reviewer,              tier: A }
+  - { id: release,              role: release-manager,            tier: B, parallel_group: docs }
+  - { id: docs,                 role: technical-writer,           tier: B, parallel_group: docs }
+  - { id: runbook,              role: ops-runbook-writer,         tier: B, parallel_group: docs }

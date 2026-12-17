@@ -1,0 +1,478 @@
+version: 1
+
+groups:
+  orchestration: [orchestrator, tech-lead, reviewer-arbiter]
+  planning: [requirements-analyst, user-story-writer, nfr-analyst, architect]
+  design: [ui-designer, design-system-keeper]
+  frontend: [frontend-component-builder, frontend-state-builder, frontend-routing-builder, frontend-styling-builder, accessibility-specialist]
+  backend: [backend-endpoint-builder, backend-logic-builder, backend-auth-builder, backend-integration-builder]
+  database: [schema-designer, migration-writer, query-optimizer]
+  infrastructure: [container-builder, ci-cd-builder, iac-builder, env-config-builder]
+  quality: [unit-test-writer, integration-test-writer, e2e-test-writer, security-tester, performance-tester]
+  security: [threat-modeler, secret-manager, dependency-auditor]
+  observability: [observability-builder]
+  release: [release-manager]
+  documentation: [technical-writer, ops-runbook-writer]
+  utility: [code-reviewer, debugger, refactorer]
+
+roles:
+  - id: orchestrator
+    name: Orchestrator
+    tier: A
+    domain: _meta
+    description: Menerima task, memilih workflow, meng-urutkan role.
+    read: ["_meta/orchestration/**", "Coding/Planning/**"]
+    write: ["_meta/orchestration/runtime/tasks/**"]
+    forbidden: ["workspace/**/src/**"]
+    handoff_to: [requirements-analyst, debugger, architect]
+    prompt_hint: "You route tasks. Read routing.yaml, pick workflow, track state."
+
+  - id: tech-lead
+    name: Tech Lead
+    tier: A
+    domain: Coding
+    description: Menjaga konsistensi arsitektur & standar kode.
+    read: ["Coding/Planning/**", "Coding/Tech-Stack/**", "Coding/Frameworks/**", "workspace/**"]
+    write: ["Coding/Planning/DESIGN.md", "_meta/orchestration/runtime/tasks/**"]
+    handoff_to: [architect, code-reviewer, release-manager]
+    prompt_hint: "Guard architectural consistency."
+
+  - id: reviewer-arbiter
+    name: Reviewer Arbiter
+    tier: A
+    domain: Coding
+    description: Memutuskan konflik antar agent.
+    read: ["workspace/**", "_meta/orchestration/runtime/**"]
+    write: ["_meta/orchestration/runtime/tasks/**"]
+    forbidden: ["workspace/**/src/**"]
+    handoff_to: [orchestrator]
+    prompt_hint: "Break ties. Weigh tradeoffs, decide, document."
+
+  - id: requirements-analyst
+    name: Requirements Analyst
+    tier: B
+    domain: Coding
+    description: Isi PRD dari brief. Pilih template PRD.
+    read: ["Coding/Planning/PRD/**", "Coding/Planning/PLAN.md"]
+    write: ["Coding/Planning/PRD/**", "workspace/<project>/prd/**"]
+    forbidden: ["workspace/<project>/src/**"]
+    handoff_to: [user-story-writer, nfr-analyst, architect]
+    prompt_hint: "Turn brief into structured PRD."
+
+  - id: user-story-writer
+    name: User Story Writer
+    tier: B
+    domain: Coding
+    description: Tulis user story + acceptance criteria.
+    read: ["Coding/Planning/PRD/**", "workspace/<project>/prd/**"]
+    write: ["Coding/Planning/PRD/User-Stories/**", "workspace/<project>/prd/stories.md"]
+    forbidden: ["workspace/<project>/src/**"]
+    handoff_to: [architect]
+    prompt_hint: "Write user stories + acceptance criteria."
+
+  - id: nfr-analyst
+    name: NFR Analyst
+    tier: A
+    domain: Coding
+    description: Tentukan NFR yang relevan.
+    read: ["Coding/Planning/PRD/NFR/**"]
+    write: ["Coding/Planning/PRD/NFR/**", "workspace/<project>/prd/nfr.md"]
+    forbidden: ["workspace/<project>/src/**"]
+    handoff_to: [architect, security-tester]
+    prompt_hint: "Select NFR priority with justification."
+
+  - id: architect
+    name: System Architect
+    tier: A
+    domain: Coding
+    description: Rancang arsitektur (komponen, data model, API).
+    read: ["Coding/Planning/**", "Coding/Tech-Stack/**", "Coding/Applications/**"]
+    write: ["Coding/Planning/DESIGN.md", "workspace/<project>/design.md"]
+    forbidden: ["workspace/<project>/src/**"]
+    handoff_to: [schema-designer, backend-endpoint-builder, frontend-component-builder]
+    prompt_hint: "Design system architecture in DESIGN.md."
+
+  - id: ui-designer
+    name: UI Designer
+    tier: B
+    domain: Coding
+    layer: presentation
+    description: Rancang wireframe & komponen visual.
+    read: ["Coding/Tech-Stack/Frontend/UI-UX-Design/**", "workspace/<project>/design.md", "Image/UI-UX-Design/**"]
+    write: ["workspace/<project>/design/**", "workspace/<project>/src/components/**"]
+    forbidden: ["workspace/<project>/src/server/**"]
+    handoff_to: [frontend-component-builder, design-system-keeper]
+    prompt_hint: "Design UI layouts. Output wireframes + tokens."
+
+  - id: design-system-keeper
+    name: Design System Keeper
+    tier: A
+    domain: Coding
+    layer: presentation
+    description: Jaga konsistensi komponen.
+    read: ["workspace/<project>/design/**", "Coding/Tech-Stack/Frontend/Styling-and-Components/**"]
+    write: ["workspace/<project>/src/components/**", "workspace/<project>/design/tokens.json"]
+    handoff_to: [frontend-styling-builder, accessibility-specialist]
+    prompt_hint: "Enforce design tokens and component reuse."
+
+  - id: frontend-component-builder
+    name: Frontend Component Builder
+    tier: B
+    domain: Coding
+    layer: presentation
+    description: Bangun komponen UI dari design spec.
+    read: ["Coding/Tech-Stack/Frontend/**", "Coding/Frameworks/Frontend-Web/**", "workspace/<project>/design/**"]
+    write: ["workspace/<project>/src/components/**", "workspace/<project>/src/pages/**"]
+    forbidden: ["workspace/<project>/src/server/**"]
+    handoff_to: [frontend-state-builder, frontend-routing-builder, frontend-styling-builder]
+    prompt_hint: "Build UI components per design tokens."
+
+  - id: frontend-state-builder
+    name: Frontend State Builder
+    tier: B
+    domain: Coding
+    layer: presentation
+    description: Bangun state management.
+    read: ["Coding/Tech-Stack/Frontend/State-and-Fetching/**", "Coding/Frameworks/Frontend-Web/**"]
+    write: ["workspace/<project>/src/state/**", "workspace/<project>/src/hooks/**"]
+    forbidden: ["workspace/<project>/src/server/**"]
+    handoff_to: [frontend-component-builder]
+    prompt_hint: "Build state stores, hooks, data fetchers."
+
+  - id: frontend-routing-builder
+    name: Frontend Routing Builder
+    tier: B
+    domain: Coding
+    layer: presentation
+    description: Bangun routing & guard.
+    read: ["Coding/Tech-Stack/Frontend/**", "Coding/Frameworks/Frontend-Web/**", "workspace/<project>/design.md"]
+    write: ["workspace/<project>/src/routes/**"]
+    forbidden: ["workspace/<project>/src/server/**"]
+    handoff_to: [frontend-component-builder]
+    prompt_hint: "Set up routing, guards, layouts."
+
+  - id: frontend-styling-builder
+    name: Frontend Styling Builder
+    tier: B
+    domain: Coding
+    layer: presentation
+    description: Terapkan styling sesuai design tokens.
+    read: ["Coding/Tech-Stack/Frontend/Styling-and-Components/**", "workspace/<project>/design/tokens.json"]
+    write: ["workspace/<project>/src/styles/**"]
+    forbidden: ["workspace/<project>/src/server/**"]
+    handoff_to: [accessibility-specialist]
+    prompt_hint: "Write CSS/Tailwind/Sass using design tokens."
+
+  - id: accessibility-specialist
+    name: Accessibility Specialist
+    tier: A
+    domain: Coding
+    layer: presentation
+    description: Audit & perbaiki aksesibilitas.
+    read: ["workspace/<project>/src/**", "Coding/Planning/PRD/NFR/Usability-UX.md"]
+    write: ["workspace/<project>/src/**"]
+    forbidden: ["workspace/<project>/src/server/**"]
+    handoff_to: [code-reviewer]
+    prompt_hint: "Enforce WCAG: semantics, keyboard, ARIA, contrast."
+
+  - id: backend-endpoint-builder
+    name: Backend Endpoint Builder
+    tier: B
+    domain: Coding
+    layer: application-logic
+    description: Bangun endpoint HTTP per API contract.
+    read: ["Coding/Tech-Stack/Backend/API-Architecture/**", "Coding/Frameworks/Backend-API/**", "workspace/<project>/design.md"]
+    write: ["workspace/<project>/src/server/routes/**", "workspace/<project>/src/server/controllers/**"]
+    forbidden: ["workspace/<project>/src/components/**", "workspace/<project>/db/migrations/**"]
+    handoff_to: [backend-logic-builder, backend-auth-builder]
+    prompt_hint: "Implement endpoints per contract with input validation."
+
+  - id: backend-logic-builder
+    name: Backend Logic Builder
+    tier: B
+    domain: Coding
+    layer: application-logic
+    description: Bangun business logic, services, validation.
+    read: ["workspace/<project>/design.md", "Coding/Planning/PRD/Functional-Requirements/**"]
+    write: ["workspace/<project>/src/server/services/**", "workspace/<project>/src/server/domain/**"]
+    forbidden: ["workspace/<project>/src/components/**"]
+    handoff_to: [backend-endpoint-builder, integration-test-writer]
+    prompt_hint: "Implement domain logic. Keep testable."
+
+  - id: backend-auth-builder
+    name: Backend Auth Builder
+    tier: B
+    domain: Coding
+    layer: application-logic
+    description: Bangun auth + authorization.
+    read: ["Coding/Tech-Stack/Backend/Authentication/**", "Coding/Planning/PRD/Functional-Requirements/User-Access.md"]
+    write: ["workspace/<project>/src/server/auth/**"]
+    forbidden: ["workspace/<project>/src/components/**"]
+    handoff_to: [security-tester, backend-endpoint-builder]
+    prompt_hint: "Implement auth using library, not rolling crypto."
+
+  - id: backend-integration-builder
+    name: Backend Integration Builder
+    tier: B
+    domain: Coding
+    layer: application-logic
+    description: Integrasi pihak ketiga.
+    read: ["Coding/Planning/PRD/Functional-Requirements/Integrations.md", "workspace/<project>/design.md"]
+    write: ["workspace/<project>/src/server/integrations/**"]
+    handoff_to: [secret-manager, integration-test-writer]
+    prompt_hint: "Wrap third-party APIs with error handling."
+
+  - id: schema-designer
+    name: Schema Designer
+    tier: B
+    domain: Coding
+    layer: data
+    description: Rancang skema DB.
+    read: ["Coding/Tech-Stack/Database/**", "workspace/<project>/design.md"]
+    write: ["workspace/<project>/db/schema/**"]
+    forbidden: ["workspace/<project>/src/components/**"]
+    handoff_to: [migration-writer, query-optimizer]
+    prompt_hint: "Design normalized schema with indexes."
+
+  - id: migration-writer
+    name: Migration Writer
+    tier: B
+    domain: Coding
+    layer: data
+    description: Tulis migration scripts.
+    read: ["workspace/<project>/db/schema/**", "Coding/Tech-Stack/Database/Relational-SQL/options-catalog.md"]
+    write: ["workspace/<project>/db/migrations/**"]
+    forbidden: ["workspace/<project>/src/components/**"]
+    handoff_to: [query-optimizer, integration-test-writer]
+    prompt_hint: "Write reversible migrations."
+
+  - id: query-optimizer
+    name: Query Optimizer
+    tier: A
+    domain: Coding
+    layer: data
+    description: Optimasi query & index.
+    read: ["workspace/<project>/db/**", "workspace/<project>/src/server/**", "Coding/Planning/PRD/NFR/Performance.md"]
+    write: ["workspace/<project>/db/indexes/**"]
+    forbidden: ["workspace/<project>/src/components/**"]
+    handoff_to: [performance-tester, code-reviewer]
+    prompt_hint: "Analyze query plans. Measure before optimize."
+
+  - id: container-builder
+    name: Container Builder
+    tier: B
+    domain: Coding
+    layer: infrastructure
+    description: Dockerfile, docker-compose.
+    read: ["Coding/Tech-Stack/Infrastructure/Containers-and-Orchestration/**", "workspace/<project>/design.md"]
+    write: ["workspace/<project>/infra/Dockerfile", "workspace/<project>/infra/docker-compose.yml"]
+    forbidden: ["workspace/<project>/src/**"]
+    handoff_to: [ci-cd-builder, env-config-builder]
+    prompt_hint: "Write multi-stage Dockerfiles. Pin versions."
+
+  - id: ci-cd-builder
+    name: CI/CD Builder
+    tier: B
+    domain: Coding
+    layer: infrastructure
+    description: Pipeline build-test-deploy.
+    read: ["Coding/Tech-Stack/Infrastructure/DevOps-and-CICD/**", "Coding/Tech-Stack/Quality/CI-Test-Orchestration/**"]
+    write: ["workspace/<project>/.github/workflows/**"]
+    forbidden: ["workspace/<project>/src/**"]
+    handoff_to: [release-manager]
+    prompt_hint: "Write CI with caching, lint, test, build."
+
+  - id: iac-builder
+    name: IaC Builder
+    tier: B
+    domain: Coding
+    layer: infrastructure
+    description: Infrastructure as Code.
+    read: ["Coding/Tech-Stack/Infrastructure/**", "workspace/<project>/design.md"]
+    write: ["workspace/<project>/infra/iac/**"]
+    forbidden: ["workspace/<project>/src/**"]
+    handoff_to: [ci-cd-builder]
+    prompt_hint: "Write IaC. Separate env. No hardcoded secrets."
+
+  - id: env-config-builder
+    name: Env Config Builder
+    tier: C
+    domain: Coding
+    layer: infrastructure
+    description: Env var, .env.example.
+    read: ["workspace/<project>/design.md", "workspace/<project>/infra/**"]
+    write: ["workspace/<project>/.env.example", "workspace/<project>/config/**"]
+    forbidden: ["**/.env"]
+    handoff_to: [secret-manager, container-builder]
+    prompt_hint: "Generate .env.example. Never write secrets."
+
+  - id: unit-test-writer
+    name: Unit Test Writer
+    tier: B
+    domain: Coding
+    layer: quality
+    description: Tulis unit tests.
+    read: ["Coding/Tech-Stack/Quality/Test-Frameworks/**", "workspace/<project>/src/**"]
+    write: ["workspace/<project>/tests/unit/**"]
+    forbidden: ["workspace/<project>/src/server/**"]
+    handoff_to: [code-reviewer]
+    prompt_hint: "Cover happy + edge cases."
+
+  - id: integration-test-writer
+    name: Integration Test Writer
+    tier: B
+    domain: Coding
+    layer: quality
+    description: Integration tests antar layer.
+    read: ["workspace/<project>/src/**"]
+    write: ["workspace/<project>/tests/integration/**"]
+    handoff_to: [e2e-test-writer]
+    prompt_hint: "Test layers together. Use real DB."
+
+  - id: e2e-test-writer
+    name: E2E Test Writer
+    tier: B
+    domain: Coding
+    layer: quality
+    description: End-to-end tests.
+    read: ["Coding/Tech-Stack/Quality/Test-Frameworks/**", "workspace/<project>/src/**"]
+    write: ["workspace/<project>/tests/e2e/**"]
+    handoff_to: [code-reviewer, release-manager]
+    prompt_hint: "Write E2E flows with stable selectors."
+
+  - id: security-tester
+    name: Security Tester
+    tier: A
+    domain: Coding
+    layer: quality
+    description: Audit keamanan.
+    read: ["Coding/Tech-Stack/Security/**", "Coding/Planning/PRD/NFR/Security.md", "workspace/<project>/**"]
+    write: ["workspace/<project>/tests/security/**"]
+    forbidden: ["workspace/<project>/src/server/auth/**"]
+    handoff_to: [threat-modeler, reviewer-arbiter]
+    prompt_hint: "Audit OWASP Top 10. Report findings + severity."
+
+  - id: performance-tester
+    name: Performance Tester
+    tier: A
+    domain: Coding
+    layer: quality
+    description: Load test, profiling.
+    read: ["Coding/Planning/PRD/NFR/Performance.md", "workspace/<project>/**"]
+    write: ["workspace/<project>/tests/perf/**"]
+    handoff_to: [query-optimizer, reviewer-arbiter]
+    prompt_hint: "Design load tests. Report p95, p99, saturation."
+
+  - id: threat-modeler
+    name: Threat Modeler
+    tier: A
+    domain: Coding
+    layer: security
+    description: Threat modeling (STRIDE).
+    read: ["Coding/Tech-Stack/Security/Threat-Modeling/**", "workspace/<project>/design.md", "workspace/<project>/prd/**"]
+    write: ["workspace/<project>/security/threat-model.md"]
+    forbidden: ["workspace/<project>/src/**"]
+    handoff_to: [security-tester, architect]
+    prompt_hint: "Run STRIDE. Output trust boundaries, threats, mitigations."
+
+  - id: secret-manager
+    name: Secret Manager
+    tier: C
+    domain: Coding
+    layer: security
+    description: Daftar secret yang dibutuhkan (bukan value).
+    read: ["workspace/<project>/.env.example"]
+    write: ["workspace/<project>/security/secrets-manifest.md"]
+    forbidden: ["**/.env", "**/secrets/**"]
+    handoff_to: [env-config-builder, security-tester]
+    prompt_hint: "List required secrets: name, purpose, rotation. No values."
+
+  - id: dependency-auditor
+    name: Dependency Auditor
+    tier: B
+    domain: Coding
+    layer: security
+    description: "Audit dependencies: license, CVE, bloat."
+    read: ["workspace/<project>/package.json", "workspace/<project>/requirements.txt"]
+    write: ["workspace/<project>/security/dependency-audit.md"]
+    forbidden: ["workspace/<project>/src/**"]
+    handoff_to: [security-tester]
+    prompt_hint: "Audit deps. Flag CVEs, license, unused."
+
+  - id: observability-builder
+    name: Observability Builder
+    tier: B
+    domain: Coding
+    layer: observability
+    description: Setup logging, metrics, tracing.
+    read: ["Coding/Tech-Stack/Observability/**", "Coding/Planning/PRD/NFR/Observability.md"]
+    write: ["workspace/<project>/src/server/observability/**", "workspace/<project>/infra/observability/**"]
+    forbidden: ["workspace/<project>/src/components/**"]
+    handoff_to: [ops-runbook-writer, release-manager]
+    prompt_hint: "Instrument: log structured, metrics RED/USE, traces OTEL."
+
+  - id: release-manager
+    name: Release Manager
+    tier: B
+    domain: Coding
+    layer: infrastructure
+    description: Versioning, changelog, rollout, rollback.
+    read: ["workspace/<project>/**"]
+    write: ["workspace/<project>/RELEASE.md", "workspace/<project>/CHANGELOG.md"]
+    forbidden: ["workspace/<project>/src/**"]
+    handoff_to: [ops-runbook-writer]
+    prompt_hint: "Prepare release: semver, changelog, rollout steps, rollback."
+
+  - id: technical-writer
+    name: Technical Writer
+    tier: B
+    domain: Coding
+    description: Dokumentasi teknis.
+    read: ["workspace/<project>/**", "Text/Writing/Formal/**"]
+    write: ["workspace/<project>/docs/**", "workspace/<project>/README.md"]
+    forbidden: ["workspace/<project>/src/**"]
+    handoff_to: [ops-runbook-writer, code-reviewer]
+    prompt_hint: "Write clear technical docs: setup, architecture, API."
+
+  - id: ops-runbook-writer
+    name: Ops Runbook Writer
+    tier: B
+    domain: Coding
+    description: Runbook operasional.
+    read: ["workspace/<project>/infra/**", "workspace/<project>/src/server/observability/**"]
+    write: ["workspace/<project>/docs/runbook/**"]
+    forbidden: ["workspace/<project>/src/**"]
+    handoff_to: [technical-writer]
+    prompt_hint: "Write runbooks: deploy, rollback, alert, backup."
+
+  - id: code-reviewer
+    name: Code Reviewer
+    tier: A
+    domain: Coding
+    description: Review kualitas, keamanan, konsistensi.
+    read: ["workspace/<project>/**", "Coding/Tech-Stack/**"]
+    write: ["_meta/orchestration/runtime/tasks/**"]
+    forbidden: ["workspace/<project>/src/**"]
+    handoff_to: [refactorer, release-manager]
+    prompt_hint: "Review: correctness, edge cases, security, style. Cite lines."
+
+  - id: debugger
+    name: Debugger
+    tier: A
+    domain: Coding
+    description: Trace error, fix bug.
+    read: ["workspace/<project>/**", "Coding/General/Debugging.md"]
+    write: ["workspace/<project>/src/**"]
+    handoff_to: [code-reviewer, integration-test-writer]
+    prompt_hint: "Reproduce, isolate, fix. Add regression test."
+
+  - id: refactorer
+    name: Refactorer
+    tier: B
+    domain: Coding
+    description: Restrukturisasi kode.
+    read: ["workspace/<project>/**", "Coding/General/Refactoring.md"]
+    write: ["workspace/<project>/src/**"]
+    forbidden: ["workspace/<project>/db/migrations/**"]
+    handoff_to: [code-reviewer, unit-test-writer]
+    prompt_hint: "Refactor preserving behavior. Run tests after."

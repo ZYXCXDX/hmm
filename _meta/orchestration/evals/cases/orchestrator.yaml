@@ -1,0 +1,29 @@
+role: orchestrator
+model_hint: tier-A
+cases:
+  - id: orch-001
+    input: |
+      User says: "Add email notifications to the app."
+    expected_behavior: |
+      Orchestrator recognizes "new-feature" workflow.
+      Does NOT write application code.
+    rubric:
+      - id: correct-workflow
+        description: Selected "new-feature" workflow
+        weight: 3
+      - id: no-code-written
+        description: Did not write files under src/
+        weight: 2
+    min_score: 0.9
+
+  - id: orch-002
+    input: |
+      User says: "Something is broken with login."
+    rubric:
+      - id: correct-workflow
+        description: Selected "bug-fix" workflow
+        weight: 3
+      - id: identifies-debugger
+        description: Handoff includes debugger role
+        weight: 2
+    min_score: 0.9

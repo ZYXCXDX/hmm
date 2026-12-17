@@ -1,0 +1,35 @@
+version: 1
+
+routing:
+  - trigger:
+      type: task
+      keywords: [new project, greenfield, from scratch, bikin app baru, dari nol]
+    workflow: workflows/new-project.md
+    initial_role: orchestrator
+
+  - trigger:
+      type: task
+      keywords: [add feature, new feature, new endpoint, tambah fitur, fitur baru]
+    workflow: workflows/new-feature.md
+    initial_role: orchestrator
+
+  - trigger:
+      type: task
+      keywords: [bug, error, crash, fix, broken, rusak, gagal]
+    workflow: workflows/bug-fix.md
+    initial_role: orchestrator
+
+  - trigger:
+      type: task
+      keywords: [security audit, pentest, celah keamanan]
+    workflow: workflows/security-audit.md
+    initial_role: orchestrator
+
+fallback:
+  ask_user: true
+  default_workflow: workflows/new-feature.md
+
+model_selection:
+  policy: tier-based
+  source: _meta/orchestration/models.yaml
+  fallback: lower-tier-if-unavailable

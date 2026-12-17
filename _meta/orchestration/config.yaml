@@ -1,0 +1,24 @@
+runtime:
+  workspace_dir: workspace
+  tasks_dir: _meta/orchestration/runtime/tasks
+  logs_dir: _meta/orchestration/runtime/logs
+  max_retries: 2
+  tool_loop_max_iterations: 20
+
+providers:
+  anthropic: { api_key_env: ANTHROPIC_API_KEY }
+  openai: { api_key_env: OPENAI_API_KEY }
+  google: { api_key_env: GOOGLE_API_KEY }
+  deepseek: { api_key_env: DEEPSEEK_API_KEY }
+
+safety:
+  protected_paths:
+    - _meta/manifest.yaml
+    - docs/RepoMaps.html
+    - .github/**
+  allowed_write_prefixes:
+    - workspace/
+    - _meta/orchestration/runtime/
+
+logging:
+  level: INFO
