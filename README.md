@@ -2,6 +2,10 @@
 
 Knowledge base + blueprint engine + AI agent orchestrator.
 
+## 🕵️ RepoMap
+
+[**Structure Repo**](https://htmlpreview.github.io/?https://raw.githubusercontent.com/ZYXCXDX/hmm/main/docs/RepoMaps.html)
+
 ## Domains
 
 - `Text/` — bahasa dan teks
