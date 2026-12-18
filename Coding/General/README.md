@@ -7,8 +7,16 @@ domain: Coding
 
 # General
 
-(TODO: content)
+Panduan tugas coding lintas bahasa: input yang dibutuhkan, langkah, contoh prompt, dan checklist.
 
 ## Daftar Isi
 
-(TODO: list files)
+- [Panduan Code Review](Code-Review.md)
+- [Panduan Code Completion](Completion.md)
+- [Panduan Debugging](Debugging.md)
+- [Panduan Docstrings](Docstrings.md)
+- [Panduan Code Generation](Generation.md)
+- [Panduan Optimization](Optimization.md)
+- [Panduan Refactoring](Refactoring.md)
+- [Panduan Testing](Testing.md)
+- [Panduan Code Translation](Translation.md)

@@ -1,10 +1,226 @@
 version: 1
 generated_by: scripts/generate_repomap.py
 files:
+- path: Audio/Live/README.md
+  id: audio.live.readme
+  title: Suara Langsung (Live)
+  type: reference
+  domain: Audio
+  layer: null
+  tags: []
+  related: []
+- path: Audio/Music/README.md
+  id: audio.music.readme
+  title: Musik
+  type: reference
+  domain: Audio
+  layer: null
+  tags: []
+  related: []
+- path: Audio/Podcast/README.md
+  id: audio.podcast.readme
+  title: Siniar (Podcast)
+  type: reference
+  domain: Audio
+  layer: null
+  tags: []
+  related: []
+- path: Audio/README.md
+  id: audio.readme
+  title: Audio
+  type: readme
+  domain: Audio
+  layer: null
+  tags: []
+  related: []
+- path: Audio/STT/README.md
+  id: audio.stt.readme
+  title: Suara ke Teks (STT)
+  type: reference
+  domain: Audio
+  layer: null
+  tags: []
+  related: []
+- path: Audio/TTS/README.md
+  id: audio.tts.readme
+  title: Teks ke Suara (TTS)
+  type: reference
+  domain: Audio
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/API-Backend/Architecture/README.md
+  id: coding.applications.api-backend.architecture
+  title: Arsitektur API Backend
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/API-Backend/Authentication/README.md
+  id: coding.applications.api-backend.authentication
+  title: Authentication dan Authorization
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/API-Backend/Database-Providers/README.md
+  id: coding.applications.api-backend.database-providers
+  title: Memilih Database Provider
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/Automation/README.md
+  id: coding.applications.automation
+  title: Automation dan Scripting
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/Data-AI/README.md
+  id: coding.applications.data-ai
+  title: Aplikasi Data dan AI
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/Desktop-Apps/Cross-Platform/README.md
+  id: coding.applications.desktop-apps.cross-platform
+  title: Desktop Cross-Platform
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/Desktop-Apps/Native/README.md
+  id: coding.applications.desktop-apps.native
+  title: Desktop Native
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/Desktop-Apps/Web-Based/README.md
+  id: coding.applications.desktop-apps.web-based
+  title: Desktop Berbasis Web (PWA)
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/Game-Dev/Browser-Games/README.md
+  id: coding.applications.game-dev.browser-games
+  title: Browser Games
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/Game-Dev/Engine-Based/README.md
+  id: coding.applications.game-dev.engine-based
+  title: Game dengan Engine
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/Game-Dev/Library-Based/README.md
+  id: coding.applications.game-dev.library-based
+  title: Game dengan Library
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/Mobile-Apps/Cross-Platform/README.md
+  id: coding.applications.mobile-apps.cross-platform
+  title: Mobile Cross-Platform
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/Mobile-Apps/Hybrid-Web/README.md
+  id: coding.applications.mobile-apps.hybrid-web
+  title: Mobile Hybrid Web
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/Mobile-Apps/Native/README.md
+  id: coding.applications.mobile-apps.native
+  title: Mobile Native
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
 - path: Coding/Applications/README.md
   id: coding.applications.readme
   title: Applications — Index
   type: readme
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/SELECTION-RULES.md
+  id: coding.applications.selection
+  title: Applications Selection Rules
+  type: selection-rules
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/Tools-CLI/README.md
+  id: coding.applications.tools-cli
+  title: Tools dan CLI
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/Web-Apps/Multi-File-Project/Framework-Based/README.md
+  id: coding.applications.web-apps.multi-file-project.framework-based
+  title: Web dengan Framework (SPA)
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/Web-Apps/Multi-File-Project/Meta-Framework/README.md
+  id: coding.applications.web-apps.multi-file-project.meta-framework
+  title: Web dengan Meta-Framework
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/Web-Apps/Multi-File-Project/Vanilla/README.md
+  id: coding.applications.web-apps.multi-file-project.vanilla
+  title: Web Multi-File Vanilla
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/Web-Apps/Single-File-App/Component-Based/README.md
+  id: coding.applications.web-apps.single-file-app.component-based
+  title: Single-File Component App
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/Web-Apps/Single-File-App/Standalone/README.md
+  id: coding.applications.web-apps.single-file-app.standalone
+  title: Standalone HTML
+  type: blueprint
   domain: Coding
   layer: null
   tags: []
@@ -16,7 +232,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/General-Purpose/csharp.md
 - path: Coding/Frameworks/Backend-API/Django.md
   id: coding.frameworks.backend-api.django
   title: Django
@@ -24,7 +241,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/General-Purpose/python.md
 - path: Coding/Frameworks/Backend-API/Express.md
   id: coding.frameworks.backend-api.express
   title: Express
@@ -32,7 +250,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/Web-Core/javascript.md
+  - Coding/Frameworks/Backend-API/NestJS.md
 - path: Coding/Frameworks/Backend-API/FastAPI.md
   id: coding.frameworks.backend-api.fastapi
   title: FastAPI
@@ -40,7 +260,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/General-Purpose/python.md
 - path: Coding/Frameworks/Backend-API/Gin-Fiber.md
   id: coding.frameworks.backend-api.gin-fiber
   title: Gin-Fiber
@@ -48,7 +269,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/General-Purpose/go.md
 - path: Coding/Frameworks/Backend-API/Laravel.md
   id: coding.frameworks.backend-api.laravel
   title: Laravel
@@ -56,7 +278,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/Web-Core/php.md
 - path: Coding/Frameworks/Backend-API/NestJS.md
   id: coding.frameworks.backend-api.nestjs
   title: NestJS
@@ -64,7 +287,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/Web-Core/typescript.md
+  - Coding/Frameworks/Backend-API/Express.md
 - path: Coding/Frameworks/Backend-API/Spring-Boot.md
   id: coding.frameworks.backend-api.spring-boot
   title: Spring-Boot
@@ -72,7 +297,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/General-Purpose/java.md
 - path: Coding/Frameworks/Data-and-AI/LangChain.md
   id: coding.frameworks.data-and-ai.langchain
   title: LangChain
@@ -80,7 +306,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/General-Purpose/python.md
 - path: Coding/Frameworks/Data-and-AI/Pandas-Polars.md
   id: coding.frameworks.data-and-ai.pandas-polars
   title: Pandas-Polars
@@ -88,7 +315,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/General-Purpose/python.md
+  - Coding/Languages/Query-and-Shell/sql.md
 - path: Coding/Frameworks/Data-and-AI/PyTorch.md
   id: coding.frameworks.data-and-ai.pytorch
   title: PyTorch
@@ -96,7 +325,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/General-Purpose/python.md
+  - Coding/Frameworks/Data-and-AI/TensorFlow.md
 - path: Coding/Frameworks/Data-and-AI/TensorFlow.md
   id: coding.frameworks.data-and-ai.tensorflow
   title: TensorFlow
@@ -104,7 +335,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Data-and-AI/PyTorch.md
 - path: Coding/Frameworks/Frontend-Web/Angular.md
   id: coding.frameworks.frontend-web.angular
   title: Angular
@@ -112,7 +344,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/Web-Core/typescript.md
 - path: Coding/Frameworks/Frontend-Web/Astro.md
   id: coding.frameworks.frontend-web.astro
   title: Astro
@@ -120,7 +353,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Frontend-Web/Next.js.md
 - path: Coding/Frameworks/Frontend-Web/Next.js.md
   id: coding.frameworks.frontend-web.next.js
   title: Next.js
@@ -128,7 +362,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Frontend-Web/React.md
 - path: Coding/Frameworks/Frontend-Web/Nuxt.md
   id: coding.frameworks.frontend-web.nuxt
   title: Nuxt
@@ -136,7 +371,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Frontend-Web/Vue.md
 - path: Coding/Frameworks/Frontend-Web/React.md
   id: coding.frameworks.frontend-web.react
   title: React
@@ -144,7 +380,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Frontend-Web/Next.js.md
+  - Coding/Languages/Web-Core/typescript.md
 - path: Coding/Frameworks/Frontend-Web/Svelte.md
   id: coding.frameworks.frontend-web.svelte
   title: Svelte
@@ -152,7 +390,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Frontend-Web/SvelteKit.md
 - path: Coding/Frameworks/Frontend-Web/SvelteKit.md
   id: coding.frameworks.frontend-web.sveltekit
   title: SvelteKit
@@ -160,7 +399,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Frontend-Web/Svelte.md
 - path: Coding/Frameworks/Frontend-Web/Vue.md
   id: coding.frameworks.frontend-web.vue
   title: Vue
@@ -168,7 +408,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Frontend-Web/Nuxt.md
 - path: Coding/Frameworks/Mobile-and-Desktop/Electron.md
   id: coding.frameworks.mobile-and-desktop.electron
   title: Electron
@@ -176,7 +417,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Mobile-and-Desktop/Tauri.md
 - path: Coding/Frameworks/Mobile-and-Desktop/Flutter.md
   id: coding.frameworks.mobile-and-desktop.flutter
   title: Flutter
@@ -184,7 +426,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/Mobile-Specific/dart.md
 - path: Coding/Frameworks/Mobile-and-Desktop/KMP.md
   id: coding.frameworks.mobile-and-desktop.kmp
   title: KMP
@@ -192,7 +435,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/Mobile-Specific/kotlin.md
 - path: Coding/Frameworks/Mobile-and-Desktop/React-Native.md
   id: coding.frameworks.mobile-and-desktop.react-native
   title: React-Native
@@ -200,7 +444,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Frontend-Web/React.md
 - path: Coding/Frameworks/Mobile-and-Desktop/Tauri.md
   id: coding.frameworks.mobile-and-desktop.tauri
   title: Tauri
@@ -208,7 +453,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/General-Purpose/rust.md
+  - Coding/Frameworks/Mobile-and-Desktop/Electron.md
 - path: Coding/Frameworks/README.md
   id: coding.frameworks.readme
   title: Frameworks — Index
@@ -224,7 +471,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/General/Testing.md
+  - Coding/General/Refactoring.md
 - path: Coding/General/Completion.md
   id: coding.general.completion
   title: Completion
@@ -232,7 +481,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/General/Generation.md
 - path: Coding/General/Debugging.md
   id: coding.general.debugging
   title: Debugging
@@ -240,7 +490,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/General/Testing.md
 - path: Coding/General/Docstrings.md
   id: coding.general.docstrings
   title: Docstrings
@@ -248,7 +499,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/General/Code-Review.md
 - path: Coding/General/Generation.md
   id: coding.general.generation
   title: Generation
@@ -256,7 +508,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/General/Testing.md
+  - Coding/General/Completion.md
 - path: Coding/General/Optimization.md
   id: coding.general.optimization
   title: Optimization
@@ -264,7 +518,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/General/Debugging.md
+  - Coding/General/Refactoring.md
 - path: Coding/General/README.md
   id: coding.general.readme
   title: General — Index
@@ -280,7 +536,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/General/Testing.md
+  - Coding/General/Code-Review.md
 - path: Coding/General/Testing.md
   id: coding.general.testing
   title: Testing
@@ -288,7 +546,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/General/Debugging.md
+  - Coding/General/Code-Review.md
 - path: Coding/General/Translation.md
   id: coding.general.translation
   title: Translation
@@ -296,7 +556,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/General/Testing.md
+  - Coding/General/Refactoring.md
 - path: Coding/Languages/Data-and-Stats/r.md
   id: coding.languages.data-and-stats.r
   title: r
@@ -304,7 +566,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Data-and-AI/Pandas-Polars.md
 - path: Coding/Languages/General-Purpose/c.md
   id: coding.languages.general-purpose.c
   title: c
@@ -312,7 +575,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/General-Purpose/cpp.md
+  - Coding/General/Debugging.md
 - path: Coding/Languages/General-Purpose/cpp.md
   id: coding.languages.general-purpose.cpp
   title: cpp
@@ -320,7 +585,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/General-Purpose/c.md
+  - Coding/Languages/General-Purpose/rust.md
 - path: Coding/Languages/General-Purpose/csharp.md
   id: coding.languages.general-purpose.csharp
   title: csharp
@@ -328,7 +595,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Backend-API/ASP-NET-Core.md
 - path: Coding/Languages/General-Purpose/go.md
   id: coding.languages.general-purpose.go
   title: go
@@ -336,7 +604,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Backend-API/Gin-Fiber.md
 - path: Coding/Languages/General-Purpose/java.md
   id: coding.languages.general-purpose.java
   title: java
@@ -344,7 +613,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Backend-API/Spring-Boot.md
+  - Coding/Languages/Mobile-Specific/kotlin.md
 - path: Coding/Languages/General-Purpose/python.md
   id: coding.languages.general-purpose.python
   title: python
@@ -352,7 +623,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Backend-API/FastAPI.md
+  - Coding/Frameworks/Backend-API/Django.md
 - path: Coding/Languages/General-Purpose/ruby.md
   id: coding.languages.general-purpose.ruby
   title: ruby
@@ -360,7 +633,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/General/Testing.md
 - path: Coding/Languages/General-Purpose/rust.md
   id: coding.languages.general-purpose.rust
   title: rust
@@ -368,7 +642,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/General-Purpose/cpp.md
+  - Coding/Frameworks/Mobile-and-Desktop/Tauri.md
 - path: Coding/Languages/Mobile-Specific/dart.md
   id: coding.languages.mobile-specific.dart
   title: dart
@@ -376,7 +652,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Mobile-and-Desktop/Flutter.md
 - path: Coding/Languages/Mobile-Specific/kotlin.md
   id: coding.languages.mobile-specific.kotlin
   title: kotlin
@@ -384,7 +661,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Mobile-and-Desktop/KMP.md
+  - Coding/Languages/General-Purpose/java.md
 - path: Coding/Languages/Mobile-Specific/swift.md
   id: coding.languages.mobile-specific.swift
   title: swift
@@ -392,7 +671,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/General/Debugging.md
 - path: Coding/Languages/Query-and-Shell/bash.md
   id: coding.languages.query-and-shell.bash
   title: bash
@@ -400,7 +680,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/Query-and-Shell/powershell.md
 - path: Coding/Languages/Query-and-Shell/powershell.md
   id: coding.languages.query-and-shell.powershell
   title: powershell
@@ -408,7 +689,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/Query-and-Shell/bash.md
 - path: Coding/Languages/Query-and-Shell/sql.md
   id: coding.languages.query-and-shell.sql
   title: sql
@@ -416,7 +698,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/General/Optimization.md
 - path: Coding/Languages/README.md
   id: coding.languages.readme
   title: Languages — Index
@@ -432,7 +715,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/Web-Core/html.md
 - path: Coding/Languages/Web-Core/html.md
   id: coding.languages.web-core.html
   title: html
@@ -440,7 +724,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/Web-Core/css.md
+  - Coding/Languages/Web-Core/javascript.md
 - path: Coding/Languages/Web-Core/javascript.md
   id: coding.languages.web-core.javascript
   title: javascript
@@ -448,7 +734,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/Web-Core/typescript.md
+  - Coding/Frameworks/Backend-API/Express.md
 - path: Coding/Languages/Web-Core/php.md
   id: coding.languages.web-core.php
   title: php
@@ -456,7 +744,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Frameworks/Backend-API/Laravel.md
 - path: Coding/Languages/Web-Core/typescript.md
   id: coding.languages.web-core.typescript
   title: typescript
@@ -464,7 +753,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Languages/Web-Core/javascript.md
 - path: Coding/Planning/DESIGN.md
   id: coding.planning.design
   title: DESIGN
@@ -750,7 +1040,7 @@ files:
   title: API-Architecture Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: application-logic
   tags: []
   related: []
 - path: Coding/Tech-Stack/Backend/Authentication/Auth-Protocols-and-Tokens/options-catalog.md
@@ -758,7 +1048,7 @@ files:
   title: Auth-Protocols-and-Tokens Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: application-logic
   tags: []
   related: []
 - path: Coding/Tech-Stack/Backend/Authentication/Auth-Providers-and-SSO/options-catalog.md
@@ -766,7 +1056,7 @@ files:
   title: Auth-Providers-and-SSO Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: application-logic
   tags: []
   related: []
 - path: Coding/Tech-Stack/Backend/Caching-and-Queues/options-catalog.md
@@ -774,13 +1064,29 @@ files:
   title: Caching-and-Queues Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: application-logic
   tags: []
   related: []
 - path: Coding/Tech-Stack/Backend/ORM-and-Validation/options-catalog.md
   id: coding.tech-stack.backend.orm-and-validation.options
   title: ORM-and-Validation Options Catalog
   type: options-catalog
+  domain: Coding
+  layer: application-logic
+  tags: []
+  related: []
+- path: Coding/Tech-Stack/Backend/README.md
+  id: coding.tech-stack.backend.readme
+  title: Backend — Index
+  type: readme
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Tech-Stack/Backend/SELECTION-RULES.md
+  id: coding.tech-stack.backend.selection
+  title: Backend Selection Rules
+  type: selection-rules
   domain: Coding
   layer: null
   tags: []
@@ -790,7 +1096,7 @@ files:
   title: Document-NoSQL Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: data
   tags: []
   related: []
 - path: Coding/Tech-Stack/Database/In-Memory-and-Search/options-catalog.md
@@ -798,13 +1104,21 @@ files:
   title: In-Memory-and-Search Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: data
   tags: []
   related: []
 - path: Coding/Tech-Stack/Database/Object-Storage/options-catalog.md
   id: coding.tech-stack.database.object-storage.options
   title: Object-Storage Options Catalog
   type: options-catalog
+  domain: Coding
+  layer: data
+  tags: []
+  related: []
+- path: Coding/Tech-Stack/Database/README.md
+  id: coding.tech-stack.database.readme
+  title: Database — Index
+  type: readme
   domain: Coding
   layer: null
   tags: []
@@ -814,6 +1128,14 @@ files:
   title: Relational-SQL Options Catalog
   type: options-catalog
   domain: Coding
+  layer: data
+  tags: []
+  related: []
+- path: Coding/Tech-Stack/Database/SELECTION-RULES.md
+  id: coding.tech-stack.database.selection
+  title: Database Selection Rules
+  type: selection-rules
+  domain: Coding
   layer: null
   tags: []
   related: []
@@ -821,6 +1143,22 @@ files:
   id: coding.tech-stack.frontend.build-and-bundlers.options
   title: Build-and-Bundlers Options Catalog
   type: options-catalog
+  domain: Coding
+  layer: presentation
+  tags: []
+  related: []
+- path: Coding/Tech-Stack/Frontend/README.md
+  id: coding.tech-stack.frontend.readme
+  title: Frontend — Index
+  type: readme
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Tech-Stack/Frontend/SELECTION-RULES.md
+  id: coding.tech-stack.frontend.selection
+  title: Frontend Selection Rules
+  type: selection-rules
   domain: Coding
   layer: null
   tags: []
@@ -830,7 +1168,7 @@ files:
   title: Client-State Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: presentation
   tags: []
   related: []
 - path: Coding/Tech-Stack/Frontend/State-and-Fetching/Server-State-Fetching/options-catalog.md
@@ -838,7 +1176,7 @@ files:
   title: Server-State-Fetching Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: presentation
   tags: []
   related: []
 - path: Coding/Tech-Stack/Frontend/Styling-and-Components/Component-Libraries/options-catalog.md
@@ -846,7 +1184,7 @@ files:
   title: Component-Libraries Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: presentation
   tags: []
   related: []
 - path: Coding/Tech-Stack/Frontend/Styling-and-Components/Styling/options-catalog.md
@@ -854,7 +1192,7 @@ files:
   title: Styling Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: presentation
   tags: []
   related: []
 - path: Coding/Tech-Stack/Frontend/UI-UX-Design/Design-Tokens-UX/options-catalog.md
@@ -862,7 +1200,7 @@ files:
   title: Design-Tokens-UX Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: presentation
   tags: []
   related: []
 - path: Coding/Tech-Stack/Frontend/UI-UX-Design/Design-Tools/options-catalog.md
@@ -870,7 +1208,7 @@ files:
   title: Design-Tools Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: presentation
   tags: []
   related: []
 - path: Coding/Tech-Stack/Infrastructure/Containers-and-Orchestration/options-catalog.md
@@ -878,7 +1216,7 @@ files:
   title: Containers-and-Orchestration Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: infrastructure
   tags: []
   related: []
 - path: Coding/Tech-Stack/Infrastructure/DevOps-and-CICD/options-catalog.md
@@ -886,13 +1224,29 @@ files:
   title: DevOps-and-CICD Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: infrastructure
   tags: []
   related: []
 - path: Coding/Tech-Stack/Infrastructure/Networking/options-catalog.md
   id: coding.tech-stack.infrastructure.networking.options
   title: Networking Options Catalog
   type: options-catalog
+  domain: Coding
+  layer: infrastructure
+  tags: []
+  related: []
+- path: Coding/Tech-Stack/Infrastructure/README.md
+  id: coding.tech-stack.infrastructure.readme
+  title: Infrastructure — Index
+  type: readme
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Tech-Stack/Infrastructure/SELECTION-RULES.md
+  id: coding.tech-stack.infrastructure.selection
+  title: Infrastructure Selection Rules
+  type: selection-rules
   domain: Coding
   layer: null
   tags: []
@@ -902,7 +1256,7 @@ files:
   title: Server-and-Hosting Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: infrastructure
   tags: []
   related: []
 - path: Coding/Tech-Stack/Observability/Incident-Tooling/options-catalog.md
@@ -910,7 +1264,7 @@ files:
   title: Incident-Tooling Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: observability
   tags: []
   related: []
 - path: Coding/Tech-Stack/Observability/Logging/options-catalog.md
@@ -918,7 +1272,7 @@ files:
   title: Logging Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: observability
   tags: []
   related: []
 - path: Coding/Tech-Stack/Observability/Metrics/options-catalog.md
@@ -926,7 +1280,7 @@ files:
   title: Metrics Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: observability
   tags: []
   related: []
 - path: Coding/Tech-Stack/Observability/README.md
@@ -950,7 +1304,7 @@ files:
   title: Tracing Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: observability
   tags: []
   related: []
 - path: Coding/Tech-Stack/Quality/CI-Test-Orchestration/options-catalog.md
@@ -958,7 +1312,7 @@ files:
   title: CI-Test-Orchestration Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: quality
   tags: []
   related: []
 - path: Coding/Tech-Stack/Quality/README.md
@@ -982,7 +1336,7 @@ files:
   title: Test-Data-Management Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: quality
   tags: []
   related: []
 - path: Coding/Tech-Stack/Quality/Test-Frameworks/options-catalog.md
@@ -990,7 +1344,7 @@ files:
   title: Test-Frameworks Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: quality
   tags: []
   related: []
 - path: Coding/Tech-Stack/Quality/Test-Strategy/options-catalog.md
@@ -998,7 +1352,7 @@ files:
   title: Test-Strategy Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: quality
   tags: []
   related: []
 - path: Coding/Tech-Stack/README.md
@@ -1009,12 +1363,20 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Tech-Stack/SELECTION-RULES.md
+  id: coding.tech-stack.selection
+  title: Tech-Stack Selection Rules
+  type: selection-rules
+  domain: Coding
+  layer: null
+  tags: []
+  related: []
 - path: Coding/Tech-Stack/Security/Application-Security/options-catalog.md
   id: coding.tech-stack.security.application-security.options
   title: Application-Security Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: security
   tags: []
   related: []
 - path: Coding/Tech-Stack/Security/Compliance/options-catalog.md
@@ -1022,7 +1384,7 @@ files:
   title: Compliance Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: security
   tags: []
   related: []
 - path: Coding/Tech-Stack/Security/Dependency-Audit/options-catalog.md
@@ -1030,7 +1392,7 @@ files:
   title: Dependency-Audit Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: security
   tags: []
   related: []
 - path: Coding/Tech-Stack/Security/README.md
@@ -1054,7 +1416,7 @@ files:
   title: Secrets-Management Options Catalog
   type: options-catalog
   domain: Coding
-  layer: null
+  layer: security
   tags: []
   related: []
 - path: Coding/Tech-Stack/Security/Threat-Modeling/options-catalog.md
@@ -1062,6 +1424,70 @@ files:
   title: Threat-Modeling Options Catalog
   type: options-catalog
   domain: Coding
+  layer: security
+  tags: []
+  related: []
+- path: Data/AI-Agents/README.md
+  id: data.ai-agents.readme
+  title: Agen AI
+  type: reference
+  domain: Data
+  layer: null
+  tags: []
+  related: []
+- path: Data/Data-Processing/README.md
+  id: data.data-processing.readme
+  title: Pemrosesan Data
+  type: reference
+  domain: Data
+  layer: null
+  tags: []
+  related: []
+- path: Data/README.md
+  id: data.readme
+  title: Data
+  type: readme
+  domain: Data
+  layer: null
+  tags: []
+  related: []
+- path: Data/Reasoning-Education/README.md
+  id: data.reasoning-education.readme
+  title: Penalaran dan Pendidikan
+  type: reference
+  domain: Data
+  layer: null
+  tags: []
+  related: []
+- path: Image/Editing-Manipulation/README.md
+  id: image.editing-manipulation.readme
+  title: Penyuntingan dan Manipulasi Gambar
+  type: reference
+  domain: Image
+  layer: null
+  tags: []
+  related: []
+- path: Image/README.md
+  id: image.readme
+  title: Image
+  type: readme
+  domain: Image
+  layer: null
+  tags: []
+  related: []
+- path: Image/Text-to-Image/README.md
+  id: image.text-to-image.readme
+  title: Teks ke Gambar
+  type: reference
+  domain: Image
+  layer: null
+  tags: []
+  related: []
+- path: Image/UI-UX-Design/README.md
+  id: image.ui-ux-design.readme
+  title: Desain UI/UX
+  type: reference
+  domain: Image
   layer: null
   tags: []
   related: []
@@ -1078,6 +1504,158 @@ files:
   title: START-HERE
   type: unknown
   domain: null
+  layer: null
+  tags: []
+  related: []
+- path: Text/Chat-Brainstorming/Fact-Checking.md
+  id: text.chat-brainstorming.fact-checking
+  title: Pemeriksaan Fakta
+  type: reference
+  domain: Text
+  layer: null
+  tags: []
+  related: []
+- path: Text/Chat-Brainstorming/General-QnA.md
+  id: text.chat-brainstorming.general-qna
+  title: Tanya Jawab Umum
+  type: reference
+  domain: Text
+  layer: null
+  tags: []
+  related: []
+- path: Text/Chat-Brainstorming/Ideation.md
+  id: text.chat-brainstorming.ideation
+  title: Ideasi dan Curah Gagasan
+  type: reference
+  domain: Text
+  layer: null
+  tags: []
+  related: []
+- path: Text/Editing-Translation/Grammar-Proofreading.md
+  id: text.editing-translation.grammar-proofreading
+  title: Tata Bahasa dan Koreksi
+  type: reference
+  domain: Text
+  layer: null
+  tags: []
+  related: []
+- path: Text/Editing-Translation/Language-Translation.md
+  id: text.editing-translation.language-translation
+  title: Penerjemahan Bahasa
+  type: reference
+  domain: Text
+  layer: null
+  tags: []
+  related: []
+- path: Text/Editing-Translation/Tone-Adjustment.md
+  id: text.editing-translation.tone-adjustment
+  title: Penyesuaian Nada
+  type: reference
+  domain: Text
+  layer: null
+  tags: []
+  related: []
+- path: Text/README.md
+  id: text.readme
+  title: Text
+  type: readme
+  domain: Text
+  layer: null
+  tags: []
+  related: []
+- path: Text/Summarization/Document-Summary.md
+  id: text.summarization.document-summary
+  title: Ringkasan Dokumen
+  type: reference
+  domain: Text
+  layer: null
+  tags: []
+  related: []
+- path: Text/Summarization/Key-Extraction.md
+  id: text.summarization.key-extraction
+  title: Ekstraksi Informasi Kunci
+  type: reference
+  domain: Text
+  layer: null
+  tags: []
+  related: []
+- path: Text/Summarization/Synthesis.md
+  id: text.summarization.synthesis
+  title: Sintesis Banyak Sumber
+  type: reference
+  domain: Text
+  layer: null
+  tags: []
+  related: []
+- path: Text/Writing/Creative/Scripts.md
+  id: text.writing.creative.scripts
+  title: Menulis Naskah
+  type: reference
+  domain: Text
+  layer: null
+  tags: []
+  related: []
+- path: Text/Writing/Creative/Stories.md
+  id: text.writing.creative.stories
+  title: Menulis Cerita
+  type: reference
+  domain: Text
+  layer: null
+  tags: []
+  related: []
+- path: Text/Writing/Formal/Articles.md
+  id: text.writing.formal.articles
+  title: Menulis Artikel
+  type: reference
+  domain: Text
+  layer: null
+  tags: []
+  related: []
+- path: Text/Writing/Formal/Emails.md
+  id: text.writing.formal.emails
+  title: Menulis Surel
+  type: reference
+  domain: Text
+  layer: null
+  tags: []
+  related: []
+- path: Text/Writing/Formal/Reports.md
+  id: text.writing.formal.reports
+  title: Menulis Laporan
+  type: reference
+  domain: Text
+  layer: null
+  tags: []
+  related: []
+- path: Video/Digital-Avatar/README.md
+  id: video.digital-avatar.readme
+  title: Avatar Digital
+  type: reference
+  domain: Video
+  layer: null
+  tags: []
+  related: []
+- path: Video/README.md
+  id: video.readme
+  title: Video
+  type: readme
+  domain: Video
+  layer: null
+  tags: []
+  related: []
+- path: Video/Text-to-Video/README.md
+  id: video.text-to-video.readme
+  title: Teks ke Video
+  type: reference
+  domain: Video
+  layer: null
+  tags: []
+  related: []
+- path: Video/Video-Editing/README.md
+  id: video.video-editing.readme
+  title: Penyuntingan Video
+  type: reference
+  domain: Video
   layer: null
   tags: []
   related: []
