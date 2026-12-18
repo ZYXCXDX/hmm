@@ -1,5 +1,6 @@
 """Execute workflow stages sequentially (MVP)."""
 import logging
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -51,7 +52,7 @@ def _run_stage(task, stage, roles, models, config):
     ws = WORKSPACE / task["project"]
     ws.mkdir(parents=True, exist_ok=True)
     try:
-        result = _loop(prov, mid, sysmsg, msgs, ws, task, role,
+        result = _loop(prov, mid, sysmsg, msgs, ws, task, role, config,
                        config.get("runtime", {}).get("tool_loop_max_iterations", 20))
     except Exception as e:
         log.exception("failed")
@@ -62,7 +63,7 @@ def _run_stage(task, stage, roles, models, config):
     print(f"  ✓ {len(result['files_written'])} files")
 
 
-def _loop(prov, model, sysmsg, msgs, ws, task, role, max_iter):
+def _loop(prov, model, sysmsg, msgs, ws, task, role, config, max_iter):
     files = []
     msgs = list(msgs)
     for _ in range(max_iter):
@@ -76,10 +77,10 @@ def _loop(prov, model, sysmsg, msgs, ws, task, role, max_iter):
         tr = []
         for tc in resp["tool_calls"]:
             if tc["name"] == "write_file":
-                full = _safe(ws, tc["args"]["path"])
+                full, err = resolve(task, role, config, tc["args"]["path"], "write")
                 if full is None:
                     tr.append({"type": "tool_result", "tool_use_id": tc["id"],
-                              "content": "ERROR: path not allowed"})
+                              "content": f"ERROR: {err}"})
                     continue
                 full.parent.mkdir(parents=True, exist_ok=True)
                 full.write_text(tc["args"]["content"], encoding="utf-8")
@@ -87,8 +88,11 @@ def _loop(prov, model, sysmsg, msgs, ws, task, role, max_iter):
                 tr.append({"type": "tool_result", "tool_use_id": tc["id"],
                           "content": f"OK: wrote {tc['args']['path']}"})
             elif tc["name"] == "read_file":
-                full = ws / tc["args"]["path"]
-                if full.exists():
+                full, err = resolve(task, role, config, tc["args"]["path"], "read")
+                if full is None:
+                    tr.append({"type": "tool_result", "tool_use_id": tc["id"],
+                              "content": f"ERROR: {err}"})
+                elif full.is_file():
                     tr.append({"type": "tool_result", "tool_use_id": tc["id"],
                               "content": full.read_text(encoding="utf-8")[:50000]})
                 else:
@@ -98,12 +102,68 @@ def _loop(prov, model, sysmsg, msgs, ws, task, role, max_iter):
     raise RuntimeError(f"loop exceeded {max_iter}")
 
 
-def _safe(ws, rel):
-    rel = rel.lstrip("/").replace("\\", "/")
-    full = (ws / rel).resolve()
-    if not str(full).startswith(str(ws.resolve())):
-        return None
-    return full
+def _glob(pattern):
+    """Glob -> regex: '**' crosses folders, '*' and '?' stay inside one folder."""
+    out, i = "", 0
+    while i < len(pattern):
+        if pattern.startswith("**/", i):
+            out += "(?:.*/)?"; i += 3
+        elif pattern.startswith("**", i):
+            out += ".*"; i += 2
+        elif pattern[i] == "*":
+            out += "[^/]*"; i += 1
+        elif pattern[i] == "?":
+            out += "[^/]"; i += 1
+        else:
+            out += re.escape(pattern[i]); i += 1
+    return re.compile(out + r"\Z")
+
+
+def _match(rel, patterns, project):
+    return any(_glob(p.replace("<project>", project)).match(rel) for p in patterns or [])
+
+
+def resolve(task, role, config, raw, mode):
+    """Map a tool path to a real file, enforcing role permissions.
+
+    A path is either workspace-relative (the default, as the prompt says) or a
+    repo-relative path the role is explicitly allowed to write (e.g. its task state).
+    Returns (Path, None) or (None, reason).
+    """
+    project = task["project"]
+    rel = str(raw).replace("\\", "/").lstrip("/")
+    if not rel or "\x00" in rel:
+        return None, "empty path"
+    parts = rel.split("/")
+    if ".." in parts:
+        return None, "path traversal not allowed"
+    ws_rel = f"workspace/{project}/{rel}"
+    perms = role.get("write", []) if mode == "write" else role.get("read", []) + role.get("write", [])
+    # Prefer the workspace-relative reading; accept a repo-relative path only if it is
+    # explicitly listed for this role.
+    if _match(ws_rel, perms, project):
+        repo_rel = ws_rel
+    elif _match(rel, perms, project):
+        repo_rel = rel
+    else:
+        return None, f"role '{role['id']}' may not {mode} '{rel}'"
+    if _match(repo_rel, role.get("forbidden", []), project) or _match(ws_rel, role.get("forbidden", []), project):
+        return None, f"'{rel}' is forbidden for role '{role['id']}'"
+    safety = config.get("safety", {})
+    if mode == "write":
+        if _match(repo_rel, safety.get("protected_paths", []), project):
+            return None, f"'{rel}' is a protected path"
+        allowed = safety.get("allowed_write_prefixes", ["workspace/"])
+        if not any(repo_rel.startswith(a) for a in allowed):
+            return None, f"'{rel}' is outside the allowed write areas"
+    full = (REPO_ROOT / repo_rel).resolve()
+    root = REPO_ROOT.resolve()
+    ws_root = (WORKSPACE / project).resolve()
+    inside = full.is_relative_to(ws_root) or full.is_relative_to(
+        root / "_meta" / "orchestration" / "runtime")
+    if not inside:
+        return None, "path escapes the workspace"
+    return full, None
 
 
 def _select(role, models):

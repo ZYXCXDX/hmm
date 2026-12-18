@@ -8,6 +8,7 @@ Commands:
   list
 """
 import argparse
+import re
 import sys
 from pathlib import Path
 
@@ -17,7 +18,13 @@ sys.path.insert(0, str(Path(__file__).parent))
 from lib import loader, router, state, executor
 
 
+SLUG = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
+
+
 def cmd_run(args):
+    if not SLUG.match(args.project) or ".." in args.project:
+        print("❌ --project must be a plain name (letters, digits, . _ -)")
+        return 1
     routing = loader.load_routing()
     matched = router.route(routing, args.type, args.brief)
     if not matched:
