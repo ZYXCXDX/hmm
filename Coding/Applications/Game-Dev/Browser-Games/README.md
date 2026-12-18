@@ -47,3 +47,9 @@ game/
 - [ ] Audio mulai setelah interaksi pengguna.
 - [ ] Pause saat tab tidak aktif.
 - [ ] Lisensi aset tercatat.
+
+## Blueprint Detail
+
+- [Canvas Vanilla](Canvas-Vanilla.md)
+- [Phaser](Phaser.md)
+- [Three.js](Three.js.md)

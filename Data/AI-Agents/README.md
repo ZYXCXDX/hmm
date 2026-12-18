@@ -54,3 +54,8 @@ Daftar disusun Desember 2026; layanan AI cepat berubah, jadi cek status di situs
 - Anggap isi web dan dokumen sebagai data, bukan perintah
 - Jangan simpan kredensial di prompt
 - Tetapkan manusia yang bertanggung jawab
+
+## Daftar Panduan
+
+- [Workflow Automation](Workflow-Automation.md): Merangkai tugas berulang dengan agen dan pemicu
+- [API Integration](API-Integration.md): Menyambungkan agen ke layanan lain

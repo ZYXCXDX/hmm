@@ -49,3 +49,11 @@ src/data/
 - [ ] Koneksi memakai TLS, kredensial di secret manager.
 - [ ] Index untuk query utama.
 - [ ] Alert kapasitas dan koneksi aktif.
+
+## Daftar Blueprint
+
+- [PostgreSQL](PostgreSQL.md): Relasional serbaguna
+- [Supabase-DB](Supabase-DB.md): Postgres terkelola dengan RLS
+- [Firebase-Firestore](Firebase-Firestore.md): Dokumen real-time
+- [MongoDB-Atlas](MongoDB-Atlas.md): Dokumen terkelola
+- [Redis](Redis.md): Cache, sesi, antrean

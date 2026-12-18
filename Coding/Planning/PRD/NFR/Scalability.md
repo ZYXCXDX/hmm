@@ -39,6 +39,82 @@ Menentukan pertumbuhan yang harus ditangani dan cara menambah kapasitas.
 - Microservices sebelum dibutuhkan.
 - Menyimpan file upload di disk lokal instance.
 
+## Scaling-Elasticity (Horizontal dan Vertical)
+
+Vertical scaling (scale up) menambah CPU/RAM pada satu node: sederhana tetapi ada batas atas dan butuh restart. Horizontal scaling (scale out) menambah jumlah node: butuh aplikasi stateless atau state yang dipisah. Elasticity adalah kemampuan menambah dan mengurangi kapasitas otomatis mengikuti beban.
+
+Template requirement (CONTOH, sesuaikan angkanya):
+
+```text
+NFR-SCALABILITY-SCL-001: Sistem tumbuh dari 1.000 ke 10.000 pengguna aktif tanpa perubahan arsitektur (contoh).
+NFR-SCALABILITY-SCL-002: Autoscaling menambah instance saat CPU di atas 70% selama 5 menit, dan siap melayani dalam 3 menit (contoh).
+NFR-SCALABILITY-SCL-003: Sesi disimpan di luar instance agar node bisa ditambah atau dibuang bebas (contoh).
+```
+
+Checklist:
+
+- [ ] Batas kapasitas saat ini diketahui lewat load test
+- [ ] Layanan stateless; session dan file di penyimpanan bersama
+- [ ] Ada batas maksimum autoscaling untuk mengontrol biaya
+- [ ] Bottleneck database (read replica, partisi) sudah dipetakan
+
+## Scaling-Elasticity (Horizontal dan Vertical)
+
+Vertical scaling (scale up) menambah CPU/RAM pada satu node: sederhana tetapi ada batas atas dan butuh restart. Horizontal scaling (scale out) menambah jumlah node: butuh aplikasi stateless atau state yang dipisah. Elasticity adalah kemampuan menambah dan mengurangi kapasitas otomatis mengikuti beban.
+
+Template requirement (CONTOH, sesuaikan angkanya):
+
+```text
+NFR-SCALABILITY-SCL-001: Sistem tumbuh dari 1.000 ke 10.000 pengguna aktif tanpa perubahan arsitektur (contoh).
+NFR-SCALABILITY-SCL-002: Autoscaling menambah instance saat CPU di atas 70% selama 5 menit, dan siap melayani dalam 3 menit (contoh).
+NFR-SCALABILITY-SCL-003: Sesi disimpan di luar instance agar node bisa ditambah atau dibuang bebas (contoh).
+```
+
+Checklist:
+
+- [ ] Batas kapasitas saat ini diketahui lewat load test
+- [ ] Layanan stateless; session dan file di penyimpanan bersama
+- [ ] Ada batas maksimum autoscaling untuk mengontrol biaya
+- [ ] Bottleneck database (read replica, partisi) sudah dipetakan
+
+## Scaling-Elasticity (Horizontal dan Vertical)
+
+Vertical scaling (scale up) menambah CPU/RAM pada satu node: sederhana tetapi ada batas atas dan butuh restart. Horizontal scaling (scale out) menambah jumlah node: butuh aplikasi stateless atau state yang dipisah. Elasticity adalah kemampuan menambah dan mengurangi kapasitas otomatis mengikuti beban.
+
+Template requirement (CONTOH, sesuaikan angkanya):
+
+```text
+NFR-SCALABILITY-SCL-001: Sistem tumbuh dari 1.000 ke 10.000 pengguna aktif tanpa perubahan arsitektur (contoh).
+NFR-SCALABILITY-SCL-002: Autoscaling menambah instance saat CPU di atas 70% selama 5 menit, dan siap melayani dalam 3 menit (contoh).
+NFR-SCALABILITY-SCL-003: Sesi disimpan di luar instance agar node bisa ditambah atau dibuang bebas (contoh).
+```
+
+Checklist:
+
+- [ ] Batas kapasitas saat ini diketahui lewat load test
+- [ ] Layanan stateless; session dan file di penyimpanan bersama
+- [ ] Ada batas maksimum autoscaling untuk mengontrol biaya
+- [ ] Bottleneck database (read replica, partisi) sudah dipetakan
+
+## Scaling-Elasticity (Horizontal dan Vertical)
+
+Vertical scaling (scale up) menambah CPU/RAM pada satu node: sederhana tetapi ada batas atas dan butuh restart. Horizontal scaling (scale out) menambah jumlah node: butuh aplikasi stateless atau state yang dipisah. Elasticity adalah kemampuan menambah dan mengurangi kapasitas otomatis mengikuti beban.
+
+Template requirement (CONTOH, sesuaikan angkanya):
+
+```text
+NFR-SCALABILITY-SCL-001: Sistem tumbuh dari 1.000 ke 10.000 pengguna aktif tanpa perubahan arsitektur (contoh).
+NFR-SCALABILITY-SCL-002: Autoscaling menambah instance saat CPU di atas 70% selama 5 menit, dan siap melayani dalam 3 menit (contoh).
+NFR-SCALABILITY-SCL-003: Sesi disimpan di luar instance agar node bisa ditambah atau dibuang bebas (contoh).
+```
+
+Checklist:
+
+- [ ] Batas kapasitas saat ini diketahui lewat load test
+- [ ] Layanan stateless; session dan file di penyimpanan bersama
+- [ ] Ada batas maksimum autoscaling untuk mengontrol biaya
+- [ ] Bottleneck database (read replica, partisi) sudah dipetakan
+
 ## Template
 
 ```text

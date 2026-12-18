@@ -54,3 +54,8 @@ Daftar disusun Desember 2026; layanan AI cepat berubah, jadi cek status di situs
 - Jangan meniru suara atau gaya khas penyanyi nyata tanpa izin
 - Ungkapkan bantuan AI bila platform mensyaratkan
 - Hormati hak cipta lirik dan sampel
+
+## Daftar Panduan
+
+- [Music Composition](Music-Composition.md): Membuat lagu dan instrumental
+- [Sound Effects](Sound-Effects.md): Efek suara dan suasana

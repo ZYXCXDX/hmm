@@ -47,3 +47,10 @@ App.tsx  (urutan isi)
 - [ ] Tidak ada secret.
 - [ ] Keyboard dan label form berfungsi.
 - [ ] Nasib data saat reload jelas bagi pengguna.
+
+## Blueprint Detail
+
+- [Single-File JSX](jsx.md)
+- [Single-File TSX](tsx.md)
+- [Single-File Vue (SFC)](vue.md)
+- [Single-File Svelte](svelte.md)

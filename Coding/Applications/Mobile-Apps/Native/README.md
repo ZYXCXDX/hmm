@@ -47,3 +47,8 @@ tests/
 - [ ] Permission dijelaskan sebelum diminta.
 - [ ] Accessibility teruji.
 - [ ] Rollout bertahap.
+
+## Blueprint Detail
+
+- [Android](Android/README.md): Kotlin, Java, Jetpack Compose
+- [iOS](iOS/README.md): Swift, SwiftUI, Objective-C

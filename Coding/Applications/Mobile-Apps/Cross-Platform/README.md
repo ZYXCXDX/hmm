@@ -48,3 +48,9 @@ app/
 - [ ] Signing key tersimpan aman.
 - [ ] Privacy form store sesuai praktik data.
 - [ ] Crash monitoring aktif.
+
+## Blueprint Detail
+
+- [Flutter Mobile](Flutter.md)
+- [React Native](React-Native.md)
+- [Kotlin Multiplatform](KMP.md)

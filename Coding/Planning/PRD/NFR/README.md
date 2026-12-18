@@ -11,21 +11,21 @@ Kualitas yang harus dipenuhi sistem, di luar fitur.
 
 ## Daftar Isi
 
-| Dokumen | Fokus |
-|---|---|
-| [Availability](Availability.md) | Menentukan seberapa sering sistem harus bisa diakses dan apa yang terjadi saat tidak. |
-| [Backup-DR](Backup-DR.md) | Memastikan data dan layanan bisa dipulihkan setelah kehilangan data atau bencana. |
-| [Compatibility](Compatibility.md) | Menetapkan platform, browser, device, dan versi yang wajib didukung. |
-| [Compliance](Compliance.md) | Mencatat regulasi, standar, dan kewajiban kontrak yang membatasi desain. |
-| [Cost-Efficiency](Cost-Efficiency.md) | Menjaga biaya operasional sebanding dengan nilai produk. |
-| [Maintainability](Maintainability.md) | Menjaga kode mudah dipahami, diubah, dan diwariskan. |
-| [Observability](Observability.md) | Membuat kondisi sistem bisa diketahui dan masalah bisa dilacak. |
-| [Performance](Performance.md) | Menentukan target kecepatan dan pemakaian resource. |
-| [Privacy](Privacy.md) | Mengatur data pribadi: dikumpulkan seperlunya, dipakai sesuai tujuan, bisa dihapus. |
-| [Reliability](Reliability.md) | Memastikan sistem menghasilkan hasil yang benar secara konsisten, termasuk saat ada gangguan. |
-| [Scalability](Scalability.md) | Menentukan pertumbuhan yang harus ditangani dan cara menambah kapasitas. |
-| [Security](Security.md) | Melindungi data, akun, dan sistem dari akses serta perubahan yang tidak sah. |
-| [Usability-UX](Usability-UX.md) | Memastikan pengguna target bisa menyelesaikan tugas dengan mudah dan inklusif. |
+| Dokumen | Fokus | Bagian |
+|---|---|---|
+| [Availability](Availability.md) | Menentukan seberapa sering sistem harus bisa diakses dan apa yang terjadi saat tidak. | Uptime-SLA |
+| [Backup-DR](Backup-DR.md) | Memastikan data dan layanan bisa dipulihkan setelah kehilangan data atau bencana. | Backup-Recovery |
+| [Compatibility](Compatibility.md) | Menetapkan platform, browser, device, dan versi yang wajib didukung. | Layout-Viewport, Progressive-Web-App, SEO-Discoverability |
+| [Compliance](Compliance.md) | Mencatat regulasi, standar, dan kewajiban kontrak yang membatasi desain. | Legal-Licenses |
+| [Cost-Efficiency](Cost-Efficiency.md) | Menjaga biaya operasional sebanding dengan nilai produk. | Resource-Cost |
+| [Maintainability](Maintainability.md) | Menjaga kode mudah dipahami, diubah, dan diwariskan. | Code-Quality |
+| [Observability](Observability.md) | Membuat kondisi sistem bisa diketahui dan masalah bisa dilacak. | Ops-Telemetry |
+| [Performance](Performance.md) | Menentukan target kecepatan dan pemakaian resource. | Latency-Throughput, Perceived-Performance |
+| [Privacy](Privacy.md) | Mengatur data pribadi: dikumpulkan seperlunya, dipakai sesuai tujuan, bisa dihapus. | Data-Privacy |
+| [Reliability](Reliability.md) | Memastikan sistem menghasilkan hasil yang benar secara konsisten, termasuk saat ada gangguan. | Resilience-Recovery |
+| [Scalability](Scalability.md) | Menentukan pertumbuhan yang harus ditangani dan cara menambah kapasitas. | Scaling-Elasticity |
+| [Security](Security.md) | Melindungi data, akun, dan sistem dari akses serta perubahan yang tidak sah. | Auth-Access, Encryption-Secrets, Threat-Prevention, Audit-Security |
+| [Usability-UX](Usability-UX.md) | Memastikan pengguna target bisa menyelesaikan tugas dengan mudah dan inklusif. | UX-Core, Accessibility-a11y, Internationalization-i18n |
 
 ## Cara Pakai
 

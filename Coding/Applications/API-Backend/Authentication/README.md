@@ -48,3 +48,12 @@ tests/auth/
 - [ ] Token punya masa berlaku dan bisa dicabut.
 - [ ] Perlindungan CSRF bila memakai cookie.
 - [ ] Pesan error tidak membocorkan keberadaan akun.
+
+## Daftar Blueprint
+
+- [Firebase-Auth](Firebase-Auth.md): Login Firebase dengan Admin SDK
+- [Supabase-Auth](Supabase-Auth.md): Auth terintegrasi RLS Postgres
+- [Google-OAuth](Google-OAuth.md): Sign in with Google (OIDC + PKCE)
+- [Clerk-Auth](Clerk-Auth.md): Komponen login siap pakai
+- [Auth0](Auth0.md): Identity platform dan SSO enterprise
+- [NextAuth](NextAuth.md): Auth.js dan status pengelolaan terbaru

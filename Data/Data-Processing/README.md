@@ -54,3 +54,9 @@ Daftar disusun Desember 2026; layanan AI cepat berubah, jadi cek status di situs
 - Anonimkan data pribadi sebelum dikirim ke layanan AI
 - Pastikan dasar hukum pemrosesan (UU Pelindungan Data Pribadi)
 - Jangan memanipulasi data demi kesimpulan
+
+## Daftar Panduan
+
+- [Structured CSV](Structured-CSV.md): Membersihkan dan mengolah tabel
+- [Data Visualization](Data-Visualization.md): Grafik dan dasbor yang jujur
+- [Information Extraction](Information-Extraction.md): Mengambil data terstruktur dari teks atau dokumen

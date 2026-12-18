@@ -47,3 +47,9 @@ app/
 - [ ] Jalan saat koneksi buruk.
 - [ ] WebView hanya memuat origin tepercaya.
 - [ ] Ketentuan store dicek.
+
+## Blueprint Detail
+
+- [Capacitor](Capacitor.md)
+- [Ionic Framework](Ionic.md)
+- [Progressive Web App (PWA)](PWA.md)

@@ -48,3 +48,9 @@ project/
 - [ ] Save/load aman antar versi.
 - [ ] Lisensi engine dan aset dicek.
 - [ ] Ketentuan store atau platform dipenuhi.
+
+## Blueprint Detail
+
+- [Unity](Unity.md)
+- [Godot](Godot.md)
+- [Unreal Engine](Unreal.md)

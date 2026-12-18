@@ -56,3 +56,9 @@ Daftar disusun Desember 2026; layanan AI cepat berubah, jadi cek status di situs
 - Jangan meniru karya atau merek dagang untuk komersial
 - Beri label gambar buatan AI bila bisa disangka foto asli
 - Baca syarat lisensi layanan
+
+## Daftar Panduan
+
+- [Digital Art](Digital-Art.md): Karya seni digital dan konsep visual
+- [Photorealistic](Photorealistic.md): Gambar menyerupai foto dari teks
+- [Illustrations](Illustrations.md): Ilustrasi untuk buku, artikel, dan materi edukasi

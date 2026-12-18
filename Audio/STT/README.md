@@ -53,3 +53,8 @@ Daftar disusun Desember 2026; layanan AI cepat berubah, jadi cek status di situs
 - Beri tahu semua peserta bahwa percakapan direkam
 - Simpan rekaman aman dan tetapkan masa hapus
 - Samarkan data sensitif sebelum dibagikan
+
+## Daftar Panduan
+
+- [Audio Transcription](Audio-Transcription.md): Mengubah rekaman menjadi teks
+- [Subtitles Generation](Subtitles-Generation.md): Subjudul dan takarir untuk video

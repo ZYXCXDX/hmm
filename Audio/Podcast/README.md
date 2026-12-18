@@ -54,3 +54,8 @@ Daftar disusun Desember 2026; layanan AI cepat berubah, jadi cek status di situs
 - Minta persetujuan narasumber untuk rekam dan terbit
 - Jangan memotong ucapan hingga maknanya berubah
 - Ungkapkan sponsor dan suara sintetis
+
+## Daftar Panduan
+
+- [Audio Overview](Audio-Overview.md): Ringkasan berbentuk audio dari sumber
+- [Audio Editing](Audio-Editing.md): Merapikan rekaman siniar

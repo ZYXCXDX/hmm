@@ -54,3 +54,8 @@ Daftar disusun Desember 2026; layanan AI cepat berubah, jadi cek status di situs
 - Pastikan hak atas musik, klip, dan fon
 - Minta izin orang yang tampil, buramkan yang tidak
 - Jangan menyusun potongan yang menyesatkan
+
+## Daftar Panduan
+
+- [Auto Cut](Auto-Cut.md): Pemotongan dan penyusunan otomatis
+- [Effects Captions](Effects-Captions.md): Efek visual, transisi, dan teks pada video

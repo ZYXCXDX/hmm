@@ -53,3 +53,8 @@ Daftar disusun Desember 2026; layanan AI cepat berubah, jadi cek status di situs
 - Kloning suara hanya dengan izin tertulis pemilik suara
 - Jangan meniru orang untuk menipu atau menyesatkan
 - Beri tahu pendengar bila suara bersifat sintetis
+
+## Daftar Panduan
+
+- [Voice Synthesis](Voice-Synthesis.md): Membuat narasi dari teks dengan suara sintetis
+- [Voice Cloning](Voice-Cloning.md): Menirukan suara dengan persetujuan pemilik

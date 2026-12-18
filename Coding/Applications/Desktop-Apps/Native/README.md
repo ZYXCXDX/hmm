@@ -47,3 +47,10 @@ App.Tests/
 - [ ] Mendukung DPI tinggi, keyboard, dan screen reader.
 - [ ] Crash report aktif tanpa data pribadi.
 - [ ] Instal dan uninstal bersih.
+
+## Blueprint Detail
+
+- [WPF (.NET)](WPF.md)
+- [Windows Forms](WinForms.md)
+- [Qt (C++/QML)](Qt.md)
+- [GTK](GTK.md)

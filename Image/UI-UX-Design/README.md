@@ -54,3 +54,9 @@ Daftar disusun Desember 2026; layanan AI cepat berubah, jadi cek status di situs
 - Hindari pola gelap yang menjebak pengguna
 - Minta persetujuan peserta uji dan lindungi datanya
 - Jangan menyalin antarmuka produk lain mentah-mentah
+
+## Daftar Panduan
+
+- [Wireframes](Wireframes.md): Kerangka tata letak antarmuka
+- [Design Assets](Design-Assets.md): Ikon, ilustrasi, dan elemen antarmuka
+- [Mockups](Mockups.md): Tampilan visual hampir final

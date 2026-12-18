@@ -55,3 +55,9 @@ Daftar disusun Desember 2026; layanan AI cepat berubah, jadi cek status di situs
 - Jangan memanipulasi foto berita atau bukti
 - Jangan menghapus tanda air milik orang lain
 - Ungkapkan perubahan besar
+
+## Daftar Panduan
+
+- [Inpainting Outpainting](Inpainting-Outpainting.md): Mengubah bagian gambar dan memperluas kanvas
+- [Upscaling](Upscaling.md): Memperbesar dan menajamkan gambar
+- [Style Transfer](Style-Transfer.md): Mengubah gambar ke gaya visual lain

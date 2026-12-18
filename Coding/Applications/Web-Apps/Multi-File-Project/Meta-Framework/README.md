@@ -48,3 +48,10 @@ tests/
 - [ ] Aturan cache tidak membocorkan data antar pengguna.
 - [ ] Core Web Vitals diperiksa.
 - [ ] Halaman 404 dan error tersedia.
+
+## Blueprint Detail
+
+- [Next.js](Next.js.md)
+- [Nuxt](Nuxt.md)
+- [SvelteKit](SvelteKit.md)
+- [Astro](Astro.md)

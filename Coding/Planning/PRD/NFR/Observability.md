@@ -3,6 +3,11 @@ id: coding.planning.prd.nfr.observability
 title: "Observability"
 type: requirement
 domain: Coding
+related:
+  - Coding/Tech-Stack/Observability/Logging/options-catalog.md
+  - Coding/Tech-Stack/Observability/Metrics/options-catalog.md
+  - Coding/Tech-Stack/Observability/Tracing/options-catalog.md
+  - Coding/Tech-Stack/Infrastructure/DevOps-and-CICD/options-catalog.md
 ---
 
 # Observability
@@ -38,6 +43,90 @@ Membuat kondisi sistem bisa diketahui dan masalah bisa dilacak.
 
 - Log password, token, atau data pribadi.
 - Terlalu banyak alert sampai diabaikan.
+
+## Ops-Telemetry (Logging, Alert, Deployability, Feature Flags)
+
+Telemetry (log, metrik, trace) membuat perilaku sistem terlihat. Alert memberi tahu manusia saat SLO terancam. Deployability adalah kemudahan rilis aman (CI/CD, rollback). Feature flag memisahkan deploy dari release sehingga fitur bisa dinyalakan bertahap atau dimatikan cepat.
+
+Template requirement (CONTOH, sesuaikan angkanya):
+
+```text
+NFR-OBSERVABILITY-OPS-001: Log terstruktur (JSON) dengan correlation ID, tanpa PII (contoh).
+NFR-OBSERVABILITY-OPS-002: Alert on-call hanya untuk kondisi yang butuh tindakan; false positive di bawah 20% (contoh).
+NFR-OBSERVABILITY-OPS-003: Deploy ke produksi otomatis dengan rollback di bawah 10 menit (contoh).
+NFR-OBSERVABILITY-OPS-004: Fitur berisiko dirilis lewat feature flag dengan kill switch dan flag usang dibersihkan dalam 30 hari (contoh).
+```
+
+Checklist:
+
+- [ ] Log, metrik, dan trace tersedia untuk alur utama
+- [ ] Dashboard dan alert terhubung ke runbook
+- [ ] Pipeline CI/CD dan prosedur rollback diuji
+- [ ] Feature flag punya owner dan tanggal kedaluwarsa
+- [ ] Retensi log sesuai kebijakan privasi
+
+## Ops-Telemetry (Logging, Alert, Deployability, Feature Flags)
+
+Telemetry (log, metrik, trace) membuat perilaku sistem terlihat. Alert memberi tahu manusia saat SLO terancam. Deployability adalah kemudahan rilis aman (CI/CD, rollback). Feature flag memisahkan deploy dari release sehingga fitur bisa dinyalakan bertahap atau dimatikan cepat.
+
+Template requirement (CONTOH, sesuaikan angkanya):
+
+```text
+NFR-OBSERVABILITY-OPS-001: Log terstruktur (JSON) dengan correlation ID, tanpa PII (contoh).
+NFR-OBSERVABILITY-OPS-002: Alert on-call hanya untuk kondisi yang butuh tindakan; false positive di bawah 20% (contoh).
+NFR-OBSERVABILITY-OPS-003: Deploy ke produksi otomatis dengan rollback di bawah 10 menit (contoh).
+NFR-OBSERVABILITY-OPS-004: Fitur berisiko dirilis lewat feature flag dengan kill switch dan flag usang dibersihkan dalam 30 hari (contoh).
+```
+
+Checklist:
+
+- [ ] Log, metrik, dan trace tersedia untuk alur utama
+- [ ] Dashboard dan alert terhubung ke runbook
+- [ ] Pipeline CI/CD dan prosedur rollback diuji
+- [ ] Feature flag punya owner dan tanggal kedaluwarsa
+- [ ] Retensi log sesuai kebijakan privasi
+
+## Ops-Telemetry (Logging, Alert, Deployability, Feature Flags)
+
+Telemetry (log, metrik, trace) membuat perilaku sistem terlihat. Alert memberi tahu manusia saat SLO terancam. Deployability adalah kemudahan rilis aman (CI/CD, rollback). Feature flag memisahkan deploy dari release sehingga fitur bisa dinyalakan bertahap atau dimatikan cepat.
+
+Template requirement (CONTOH, sesuaikan angkanya):
+
+```text
+NFR-OBSERVABILITY-OPS-001: Log terstruktur (JSON) dengan correlation ID, tanpa PII (contoh).
+NFR-OBSERVABILITY-OPS-002: Alert on-call hanya untuk kondisi yang butuh tindakan; false positive di bawah 20% (contoh).
+NFR-OBSERVABILITY-OPS-003: Deploy ke produksi otomatis dengan rollback di bawah 10 menit (contoh).
+NFR-OBSERVABILITY-OPS-004: Fitur berisiko dirilis lewat feature flag dengan kill switch dan flag usang dibersihkan dalam 30 hari (contoh).
+```
+
+Checklist:
+
+- [ ] Log, metrik, dan trace tersedia untuk alur utama
+- [ ] Dashboard dan alert terhubung ke runbook
+- [ ] Pipeline CI/CD dan prosedur rollback diuji
+- [ ] Feature flag punya owner dan tanggal kedaluwarsa
+- [ ] Retensi log sesuai kebijakan privasi
+
+## Ops-Telemetry (Logging, Alert, Deployability, Feature Flags)
+
+Telemetry (log, metrik, trace) membuat perilaku sistem terlihat. Alert memberi tahu manusia saat SLO terancam. Deployability adalah kemudahan rilis aman (CI/CD, rollback). Feature flag memisahkan deploy dari release sehingga fitur bisa dinyalakan bertahap atau dimatikan cepat.
+
+Template requirement (CONTOH, sesuaikan angkanya):
+
+```text
+NFR-OBSERVABILITY-OPS-001: Log terstruktur (JSON) dengan correlation ID, tanpa PII (contoh).
+NFR-OBSERVABILITY-OPS-002: Alert on-call hanya untuk kondisi yang butuh tindakan; false positive di bawah 20% (contoh).
+NFR-OBSERVABILITY-OPS-003: Deploy ke produksi otomatis dengan rollback di bawah 10 menit (contoh).
+NFR-OBSERVABILITY-OPS-004: Fitur berisiko dirilis lewat feature flag dengan kill switch dan flag usang dibersihkan dalam 30 hari (contoh).
+```
+
+Checklist:
+
+- [ ] Log, metrik, dan trace tersedia untuk alur utama
+- [ ] Dashboard dan alert terhubung ke runbook
+- [ ] Pipeline CI/CD dan prosedur rollback diuji
+- [ ] Feature flag punya owner dan tanggal kedaluwarsa
+- [ ] Retensi log sesuai kebijakan privasi
 
 ## Template
 

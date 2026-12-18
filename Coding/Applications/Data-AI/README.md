@@ -49,3 +49,9 @@ project/
 - [ ] Data pribadi di-mask.
 - [ ] Batas biaya dan rate limit API model.
 - [ ] Fallback bila model gagal; input tak tepercaya dibatasi aksesnya.
+
+## Daftar Blueprint
+
+- [Analysis-Scripts](Analysis-Scripts.md): Analisis data berbasis skrip
+- [Machine-Learning](Machine-Learning.md): Pelatihan dan serving model
+- [Notebooks](Notebooks.md): Eksplorasi interaktif

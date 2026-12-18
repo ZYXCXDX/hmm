@@ -47,3 +47,8 @@ tests/
 - [ ] Installer ditandatangani (dan notarized di macOS).
 - [ ] Update dan rollback teruji.
 - [ ] Data pengguna aman saat upgrade.
+
+## Blueprint Detail
+
+- [JavaFX](JavaFX.md)
+- [Flutter Desktop](Flutter-Desktop.md)

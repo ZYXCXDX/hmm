@@ -49,3 +49,9 @@ game/
 - [ ] Tidak ada kebocoran resource.
 - [ ] Build jalan di mesin bersih.
 - [ ] Lisensi library dan aset tercatat.
+
+## Blueprint Detail
+
+- [Pygame](Pygame.md)
+- [LibGDX](LibGDX.md)
+- [LOVE (Love2D)](Love2D.md)

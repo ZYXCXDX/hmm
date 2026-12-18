@@ -51,3 +51,10 @@ migrations/
 - [ ] Migrasi teruji maju dan rollback.
 - [ ] Health check, structured log, rate limit aktif.
 - [ ] Tidak ada secret di repo.
+
+## Daftar Blueprint
+
+- [REST](REST.md): API berbasis resource dan OpenAPI
+- [GraphQL](GraphQL.md): Skema bertipe dengan query fleksibel
+- [Microservices](Microservices.md): Layanan independen dan event
+- [Serverless](Serverless.md): Fungsi event-driven tanpa kelola server

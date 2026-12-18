@@ -3,6 +3,9 @@ id: coding.planning.prd.nfr.maintainability
 title: "Maintainability"
 type: requirement
 domain: Coding
+related:
+  - Coding/Tech-Stack/Quality/Test-Strategy/options-catalog.md
+  - Coding/General/Testing.md
 ---
 
 # Maintainability
@@ -38,6 +41,86 @@ Menjaga kode mudah dipahami, diubah, dan diwariskan.
 
 - Mengejar coverage tanpa assertion bermakna.
 - Dokumentasi yang hanya ada di kepala satu orang.
+
+## Code-Quality (Kualitas Kode)
+
+Kualitas kode menentukan biaya perubahan di masa depan: keterbacaan, modularitas, test, dokumentasi, dan konsistensi gaya. Atur lewat standar coding, linter, formatter, code review, dan gerbang kualitas di CI.
+
+Template requirement (CONTOH, sesuaikan angkanya):
+
+```text
+NFR-MAINTAINABILITY-CQ-001: Lint dan format wajib lulus sebelum merge (contoh).
+NFR-MAINTAINABILITY-CQ-002: Cakupan test modul inti minimal 70% dan tanpa test yang flaky (contoh).
+NFR-MAINTAINABILITY-CQ-003: Setiap PR direview minimal satu orang; fungsi di bawah 50 baris bila memungkinkan (contoh).
+```
+
+Checklist:
+
+- [ ] Standar coding dan struktur folder terdokumentasi
+- [ ] Linter, formatter, type check berjalan di CI
+- [ ] Keputusan arsitektur dicatat (ADR)
+- [ ] Utang teknis dilacak dan dijadwalkan
+- [ ] Dependensi diperbarui berkala
+
+## Code-Quality (Kualitas Kode)
+
+Kualitas kode menentukan biaya perubahan di masa depan: keterbacaan, modularitas, test, dokumentasi, dan konsistensi gaya. Atur lewat standar coding, linter, formatter, code review, dan gerbang kualitas di CI.
+
+Template requirement (CONTOH, sesuaikan angkanya):
+
+```text
+NFR-MAINTAINABILITY-CQ-001: Lint dan format wajib lulus sebelum merge (contoh).
+NFR-MAINTAINABILITY-CQ-002: Cakupan test modul inti minimal 70% dan tanpa test yang flaky (contoh).
+NFR-MAINTAINABILITY-CQ-003: Setiap PR direview minimal satu orang; fungsi di bawah 50 baris bila memungkinkan (contoh).
+```
+
+Checklist:
+
+- [ ] Standar coding dan struktur folder terdokumentasi
+- [ ] Linter, formatter, type check berjalan di CI
+- [ ] Keputusan arsitektur dicatat (ADR)
+- [ ] Utang teknis dilacak dan dijadwalkan
+- [ ] Dependensi diperbarui berkala
+
+## Code-Quality (Kualitas Kode)
+
+Kualitas kode menentukan biaya perubahan di masa depan: keterbacaan, modularitas, test, dokumentasi, dan konsistensi gaya. Atur lewat standar coding, linter, formatter, code review, dan gerbang kualitas di CI.
+
+Template requirement (CONTOH, sesuaikan angkanya):
+
+```text
+NFR-MAINTAINABILITY-CQ-001: Lint dan format wajib lulus sebelum merge (contoh).
+NFR-MAINTAINABILITY-CQ-002: Cakupan test modul inti minimal 70% dan tanpa test yang flaky (contoh).
+NFR-MAINTAINABILITY-CQ-003: Setiap PR direview minimal satu orang; fungsi di bawah 50 baris bila memungkinkan (contoh).
+```
+
+Checklist:
+
+- [ ] Standar coding dan struktur folder terdokumentasi
+- [ ] Linter, formatter, type check berjalan di CI
+- [ ] Keputusan arsitektur dicatat (ADR)
+- [ ] Utang teknis dilacak dan dijadwalkan
+- [ ] Dependensi diperbarui berkala
+
+## Code-Quality (Kualitas Kode)
+
+Kualitas kode menentukan biaya perubahan di masa depan: keterbacaan, modularitas, test, dokumentasi, dan konsistensi gaya. Atur lewat standar coding, linter, formatter, code review, dan gerbang kualitas di CI.
+
+Template requirement (CONTOH, sesuaikan angkanya):
+
+```text
+NFR-MAINTAINABILITY-CQ-001: Lint dan format wajib lulus sebelum merge (contoh).
+NFR-MAINTAINABILITY-CQ-002: Cakupan test modul inti minimal 70% dan tanpa test yang flaky (contoh).
+NFR-MAINTAINABILITY-CQ-003: Setiap PR direview minimal satu orang; fungsi di bawah 50 baris bila memungkinkan (contoh).
+```
+
+Checklist:
+
+- [ ] Standar coding dan struktur folder terdokumentasi
+- [ ] Linter, formatter, type check berjalan di CI
+- [ ] Keputusan arsitektur dicatat (ADR)
+- [ ] Utang teknis dilacak dan dijadwalkan
+- [ ] Dependensi diperbarui berkala
 
 ## Template
 

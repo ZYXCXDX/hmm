@@ -54,3 +54,9 @@ Daftar disusun Desember 2026; layanan AI cepat berubah, jadi cek status di situs
 - Ikuti aturan sekolah soal pemakaian AI
 - Lindungi data anak dan libatkan orang tua atau guru
 - Penilaian penting tetap diputuskan manusia
+
+## Daftar Panduan
+
+- [Math Logic](Math-Logic.md): Soal hitung dan penalaran
+- [Tutoring Quiz](Tutoring-Quiz.md): Belajar interaktif dan latihan soal
+- [Academic Research](Academic-Research.md): Membaca, merangkum, dan menyusun literatur

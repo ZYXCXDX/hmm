@@ -53,3 +53,7 @@ Daftar disusun Desember 2026; layanan AI cepat berubah, jadi cek status di situs
 - Sampaikan sejak awal bahwa lawan bicara adalah AI
 - Minta persetujuan bila percakapan direkam
 - Jangan menyimpan data suara lebih lama dari perlu
+
+## Daftar Panduan
+
+- [Realtime Voice Chat](Realtime-Voice-Chat.md): Percakapan suara dua arah dengan AI

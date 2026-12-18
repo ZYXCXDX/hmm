@@ -48,3 +48,8 @@ tests/
 - [ ] Bisa di-install dan dibuka ulang.
 - [ ] Versi baru tidak tertahan cache lama.
 - [ ] Keterbatasan per browser terdokumentasi.
+
+## Blueprint Detail
+
+- [Electron](Electron.md)
+- [Tauri](Tauri.md)

@@ -53,3 +53,8 @@ Daftar disusun Desember 2026; layanan AI cepat berubah, jadi cek status di situs
 - Wajib izin tertulis untuk wajah dan suara seseorang, termasuk ruang lingkup dan masa berlaku
 - Izin bisa dicabut; siapkan penghapusan
 - Jangan membuat avatar mengucapkan dukungan yang tidak pernah diberikan
+
+## Daftar Panduan
+
+- [AI Presenters](AI-Presenters.md): Presenter virtual untuk pelatihan dan komunikasi
+- [Talking Head](Talking-Head.md): Foto yang dianimasikan menjadi wajah berbicara

@@ -9,9 +9,49 @@ files:
   layer: null
   tags: []
   related: []
+- path: Audio/Live/Realtime-Voice-Chat.md
+  id: audio.live.realtime-voice-chat
+  title: Obrolan Suara Waktu Nyata
+  type: reference
+  domain: Audio
+  layer: null
+  tags: []
+  related: []
+- path: Audio/Music/Music-Composition.md
+  id: audio.music.music-composition
+  title: Komposisi Musik
+  type: reference
+  domain: Audio
+  layer: null
+  tags: []
+  related: []
 - path: Audio/Music/README.md
   id: audio.music.readme
   title: Musik
+  type: reference
+  domain: Audio
+  layer: null
+  tags: []
+  related: []
+- path: Audio/Music/Sound-Effects.md
+  id: audio.music.sound-effects
+  title: Efek Suara
+  type: reference
+  domain: Audio
+  layer: null
+  tags: []
+  related: []
+- path: Audio/Podcast/Audio-Editing.md
+  id: audio.podcast.audio-editing
+  title: Penyuntingan Audio
+  type: reference
+  domain: Audio
+  layer: null
+  tags: []
+  related: []
+- path: Audio/Podcast/Audio-Overview.md
+  id: audio.podcast.audio-overview
+  title: Ringkasan Audio
   type: reference
   domain: Audio
   layer: null
@@ -33,9 +73,25 @@ files:
   layer: null
   tags: []
   related: []
+- path: Audio/STT/Audio-Transcription.md
+  id: audio.stt.audio-transcription
+  title: Transkripsi Audio
+  type: reference
+  domain: Audio
+  layer: null
+  tags: []
+  related: []
 - path: Audio/STT/README.md
   id: audio.stt.readme
   title: Suara ke Teks (STT)
+  type: reference
+  domain: Audio
+  layer: null
+  tags: []
+  related: []
+- path: Audio/STT/Subtitles-Generation.md
+  id: audio.stt.subtitles-generation
+  title: Pembuatan Teks Terjemahan dan Subjudul
   type: reference
   domain: Audio
   layer: null
@@ -49,6 +105,45 @@ files:
   layer: null
   tags: []
   related: []
+- path: Audio/TTS/Voice-Cloning.md
+  id: audio.tts.voice-cloning
+  title: Kloning Suara
+  type: reference
+  domain: Audio
+  layer: null
+  tags: []
+  related: []
+- path: Audio/TTS/Voice-Synthesis.md
+  id: audio.tts.voice-synthesis
+  title: Sintesis Suara
+  type: reference
+  domain: Audio
+  layer: null
+  tags: []
+  related: []
+- path: Coding/Applications/API-Backend/Architecture/GraphQL.md
+  id: coding.applications.api-backend.architecture.graphql
+  title: Blueprint GraphQL API
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Backend/API-Architecture/options-catalog.md
+  - Coding/Frameworks/Backend-API/NestJS.md
+  - Coding/Tech-Stack/Security/Application-Security/options-catalog.md
+- path: Coding/Applications/API-Backend/Architecture/Microservices.md
+  id: coding.applications.api-backend.architecture.microservices
+  title: Blueprint Microservices
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Backend/API-Architecture/options-catalog.md
+  - Coding/Tech-Stack/Backend/Caching-and-Queues/options-catalog.md
+  - Coding/Tech-Stack/Infrastructure/Containers-and-Orchestration/options-catalog.md
+  - Coding/Tech-Stack/Infrastructure/DevOps-and-CICD/options-catalog.md
 - path: Coding/Applications/API-Backend/Architecture/README.md
   id: coding.applications.api-backend.architecture
   title: Arsitektur API Backend
@@ -57,6 +152,84 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/API-Backend/Architecture/REST.md
+  id: coding.applications.api-backend.architecture.rest
+  title: Blueprint REST API
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Backend/API-Architecture/options-catalog.md
+  - Coding/Frameworks/Backend-API/FastAPI.md
+  - Coding/Frameworks/Backend-API/NestJS.md
+  - Coding/Tech-Stack/Security/Application-Security/options-catalog.md
+- path: Coding/Applications/API-Backend/Architecture/Serverless.md
+  id: coding.applications.api-backend.architecture.serverless
+  title: Blueprint Serverless
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Backend/API-Architecture/options-catalog.md
+  - Coding/Tech-Stack/Infrastructure/Server-and-Hosting/options-catalog.md
+  - Coding/Tech-Stack/Security/Secrets-Management/options-catalog.md
+- path: Coding/Applications/API-Backend/Authentication/Auth0.md
+  id: coding.applications.api-backend.authentication.auth0
+  title: Blueprint Auth0
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Backend/Authentication/Auth-Providers-and-SSO/options-catalog.md
+  - Coding/Tech-Stack/Backend/Authentication/Auth-Protocols-and-Tokens/options-catalog.md
+  - Coding/Tech-Stack/Security/Application-Security/options-catalog.md
+- path: Coding/Applications/API-Backend/Authentication/Clerk-Auth.md
+  id: coding.applications.api-backend.authentication.clerk-auth
+  title: Blueprint Clerk Authentication
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Backend/Authentication/Auth-Providers-and-SSO/options-catalog.md
+  - Coding/Tech-Stack/Backend/Authentication/Auth-Protocols-and-Tokens/options-catalog.md
+  - Coding/Tech-Stack/Security/Application-Security/options-catalog.md
+- path: Coding/Applications/API-Backend/Authentication/Firebase-Auth.md
+  id: coding.applications.api-backend.authentication.firebase-auth
+  title: Blueprint Firebase Authentication
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Backend/Authentication/Auth-Providers-and-SSO/options-catalog.md
+  - Coding/Tech-Stack/Backend/Authentication/Auth-Protocols-and-Tokens/options-catalog.md
+  - Coding/Tech-Stack/Security/Secrets-Management/options-catalog.md
+- path: Coding/Applications/API-Backend/Authentication/Google-OAuth.md
+  id: coding.applications.api-backend.authentication.google-oauth
+  title: Blueprint Google OAuth (Sign in with Google)
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Backend/Authentication/Auth-Providers-and-SSO/options-catalog.md
+  - Coding/Tech-Stack/Backend/Authentication/Auth-Protocols-and-Tokens/options-catalog.md
+  - Coding/Tech-Stack/Security/Application-Security/options-catalog.md
+- path: Coding/Applications/API-Backend/Authentication/NextAuth.md
+  id: coding.applications.api-backend.authentication.nextauth
+  title: Blueprint NextAuth / Auth.js
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Backend/Authentication/Auth-Providers-and-SSO/options-catalog.md
+  - Coding/Tech-Stack/Backend/Authentication/Auth-Protocols-and-Tokens/options-catalog.md
+  - Coding/Tech-Stack/Security/Application-Security/options-catalog.md
 - path: Coding/Applications/API-Backend/Authentication/README.md
   id: coding.applications.api-backend.authentication
   title: Authentication dan Authorization
@@ -65,6 +238,50 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/API-Backend/Authentication/Supabase-Auth.md
+  id: coding.applications.api-backend.authentication.supabase-auth
+  title: Blueprint Supabase Auth
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Backend/Authentication/Auth-Providers-and-SSO/options-catalog.md
+  - Coding/Tech-Stack/Backend/Authentication/Auth-Protocols-and-Tokens/options-catalog.md
+  - Coding/Tech-Stack/Database/Relational-SQL/options-catalog.md
+- path: Coding/Applications/API-Backend/Database-Providers/Firebase-Firestore.md
+  id: coding.applications.api-backend.database-providers.firebase-firestore
+  title: Blueprint Firebase Firestore
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Database/Document-NoSQL/options-catalog.md
+  - Coding/Tech-Stack/Backend/Authentication/Auth-Providers-and-SSO/options-catalog.md
+  - Coding/Tech-Stack/Security/Application-Security/options-catalog.md
+- path: Coding/Applications/API-Backend/Database-Providers/MongoDB-Atlas.md
+  id: coding.applications.api-backend.database-providers.mongodb-atlas
+  title: Blueprint MongoDB Atlas
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Database/Document-NoSQL/options-catalog.md
+  - Coding/Tech-Stack/Database/In-Memory-and-Search/options-catalog.md
+  - Coding/Tech-Stack/Security/Secrets-Management/options-catalog.md
+- path: Coding/Applications/API-Backend/Database-Providers/PostgreSQL.md
+  id: coding.applications.api-backend.database-providers.postgresql
+  title: Blueprint PostgreSQL
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Database/Relational-SQL/options-catalog.md
+  - Coding/Tech-Stack/Backend/Caching-and-Queues/options-catalog.md
+  - Coding/Tech-Stack/Security/Secrets-Management/options-catalog.md
 - path: Coding/Applications/API-Backend/Database-Providers/README.md
   id: coding.applications.api-backend.database-providers
   title: Memilih Database Provider
@@ -73,6 +290,39 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/API-Backend/Database-Providers/Redis.md
+  id: coding.applications.api-backend.database-providers.redis
+  title: Blueprint Redis
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Database/In-Memory-and-Search/options-catalog.md
+  - Coding/Tech-Stack/Backend/Caching-and-Queues/options-catalog.md
+  - Coding/Tech-Stack/Security/Secrets-Management/options-catalog.md
+- path: Coding/Applications/API-Backend/Database-Providers/Supabase-DB.md
+  id: coding.applications.api-backend.database-providers.supabase-db
+  title: Blueprint Supabase Database
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Database/Relational-SQL/options-catalog.md
+  - Coding/Tech-Stack/Backend/Authentication/Auth-Providers-and-SSO/options-catalog.md
+  - Coding/Tech-Stack/Security/Secrets-Management/options-catalog.md
+- path: Coding/Applications/Automation/Bots.md
+  id: coding.applications.automation.bots
+  title: Blueprint Bots
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Infrastructure/DevOps-and-CICD/options-catalog.md
+  - Coding/Tech-Stack/Security/Secrets-Management/options-catalog.md
+  - Coding/Tech-Stack/Security/Application-Security/options-catalog.md
 - path: Coding/Applications/Automation/README.md
   id: coding.applications.automation
   title: Automation dan Scripting
@@ -81,6 +331,61 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Automation/Scrapers.md
+  id: coding.applications.automation.scrapers
+  title: Blueprint Scrapers
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Infrastructure/DevOps-and-CICD/options-catalog.md
+  - Coding/Tech-Stack/Security/Secrets-Management/options-catalog.md
+  - Coding/Tech-Stack/Quality/Test-Frameworks/options-catalog.md
+- path: Coding/Applications/Automation/Scripts.md
+  id: coding.applications.automation.scripts
+  title: Blueprint Scripts
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Infrastructure/DevOps-and-CICD/options-catalog.md
+  - Coding/Tech-Stack/Security/Secrets-Management/options-catalog.md
+  - Coding/Tech-Stack/Quality/Test-Frameworks/options-catalog.md
+- path: Coding/Applications/Data-AI/Analysis-Scripts.md
+  id: coding.applications.data-ai.analysis-scripts
+  title: Blueprint Analysis Scripts
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Data-and-AI/Pandas-Polars.md
+  - Coding/Tech-Stack/Database/Relational-SQL/options-catalog.md
+  - Coding/Tech-Stack/Quality/Test-Frameworks/options-catalog.md
+- path: Coding/Applications/Data-AI/Machine-Learning.md
+  id: coding.applications.data-ai.machine-learning
+  title: Blueprint Machine Learning
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Data-and-AI/Pandas-Polars.md
+  - Coding/Frameworks/Data-and-AI/PyTorch.md
+  - Coding/Frameworks/Data-and-AI/TensorFlow.md
+- path: Coding/Applications/Data-AI/Notebooks.md
+  id: coding.applications.data-ai.notebooks
+  title: Blueprint Notebooks
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Data-and-AI/Pandas-Polars.md
+  - Coding/Frameworks/Data-and-AI/PyTorch.md
+  - Coding/Tech-Stack/Security/Dependency-Audit/options-catalog.md
 - path: Coding/Applications/Data-AI/README.md
   id: coding.applications.data-ai
   title: Aplikasi Data dan AI
@@ -89,6 +394,25 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Desktop-Apps/Cross-Platform/Flutter-Desktop.md
+  id: coding.applications.desktop-apps.cross-platform.flutter-desktop
+  title: 'Blueprint: Flutter Desktop'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Mobile-and-Desktop/Flutter.md
+  - Coding/Languages/Mobile-Specific/dart.md
+- path: Coding/Applications/Desktop-Apps/Cross-Platform/JavaFX.md
+  id: coding.applications.desktop-apps.cross-platform.javafx
+  title: 'Blueprint: JavaFX'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/General-Purpose/java.md
 - path: Coding/Applications/Desktop-Apps/Cross-Platform/README.md
   id: coding.applications.desktop-apps.cross-platform
   title: Desktop Cross-Platform
@@ -97,6 +421,26 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Desktop-Apps/Native/GTK.md
+  id: coding.applications.desktop-apps.native.gtk
+  title: 'Blueprint: GTK'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/General-Purpose/c.md
+  - Coding/Languages/General-Purpose/python.md
+- path: Coding/Applications/Desktop-Apps/Native/Qt.md
+  id: coding.applications.desktop-apps.native.qt
+  title: 'Blueprint: Qt (C++/QML)'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/General-Purpose/cpp.md
+  - Coding/Languages/General-Purpose/python.md
 - path: Coding/Applications/Desktop-Apps/Native/README.md
   id: coding.applications.desktop-apps.native
   title: Desktop Native
@@ -105,6 +449,35 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Desktop-Apps/Native/WPF.md
+  id: coding.applications.desktop-apps.native.wpf
+  title: 'Blueprint: WPF (.NET)'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/General-Purpose/csharp.md
+- path: Coding/Applications/Desktop-Apps/Native/WinForms.md
+  id: coding.applications.desktop-apps.native.winforms
+  title: 'Blueprint: Windows Forms'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/General-Purpose/csharp.md
+- path: Coding/Applications/Desktop-Apps/Web-Based/Electron.md
+  id: coding.applications.desktop-apps.web-based.electron
+  title: 'Blueprint: Electron'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Mobile-and-Desktop/Electron.md
+  - Coding/Languages/Web-Core/javascript.md
+  - Coding/Languages/Web-Core/typescript.md
 - path: Coding/Applications/Desktop-Apps/Web-Based/README.md
   id: coding.applications.desktop-apps.web-based
   title: Desktop Berbasis Web (PWA)
@@ -113,6 +486,38 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Desktop-Apps/Web-Based/Tauri.md
+  id: coding.applications.desktop-apps.web-based.tauri
+  title: 'Blueprint: Tauri'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Mobile-and-Desktop/Tauri.md
+  - Coding/Languages/General-Purpose/rust.md
+  - Coding/Languages/Web-Core/typescript.md
+- path: Coding/Applications/Game-Dev/Browser-Games/Canvas-Vanilla.md
+  id: coding.applications.game-dev.browser-games.canvas-vanilla
+  title: 'Blueprint: Canvas Vanilla'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/Web-Core/javascript.md
+  - Coding/Languages/Web-Core/html.md
+  - Coding/Languages/Web-Core/typescript.md
+- path: Coding/Applications/Game-Dev/Browser-Games/Phaser.md
+  id: coding.applications.game-dev.browser-games.phaser
+  title: 'Blueprint: Phaser'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/Web-Core/javascript.md
+  - Coding/Languages/Web-Core/typescript.md
 - path: Coding/Applications/Game-Dev/Browser-Games/README.md
   id: coding.applications.game-dev.browser-games
   title: Browser Games
@@ -121,6 +526,26 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Game-Dev/Browser-Games/Three.js.md
+  id: coding.applications.game-dev.browser-games.three-js
+  title: 'Blueprint: Three.js'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/Web-Core/javascript.md
+  - Coding/Languages/Web-Core/typescript.md
+- path: Coding/Applications/Game-Dev/Engine-Based/Godot.md
+  id: coding.applications.game-dev.engine-based.godot
+  title: 'Blueprint: Godot'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/General-Purpose/cpp.md
+  - Coding/Languages/General-Purpose/csharp.md
 - path: Coding/Applications/Game-Dev/Engine-Based/README.md
   id: coding.applications.game-dev.engine-based
   title: Game dengan Engine
@@ -129,6 +554,53 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Game-Dev/Engine-Based/Unity.md
+  id: coding.applications.game-dev.engine-based.unity
+  title: 'Blueprint: Unity'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/General-Purpose/csharp.md
+- path: Coding/Applications/Game-Dev/Engine-Based/Unreal.md
+  id: coding.applications.game-dev.engine-based.unreal
+  title: 'Blueprint: Unreal Engine'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/General-Purpose/cpp.md
+- path: Coding/Applications/Game-Dev/Library-Based/LibGDX.md
+  id: coding.applications.game-dev.library-based.libgdx
+  title: 'Blueprint: LibGDX'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/General-Purpose/java.md
+  - Coding/Languages/Mobile-Specific/kotlin.md
+- path: Coding/Applications/Game-Dev/Library-Based/Love2D.md
+  id: coding.applications.game-dev.library-based.love2d
+  title: 'Blueprint: LOVE (Love2D)'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/General-Purpose/c.md
+  - Coding/Languages/General-Purpose/python.md
+- path: Coding/Applications/Game-Dev/Library-Based/Pygame.md
+  id: coding.applications.game-dev.library-based.pygame
+  title: 'Blueprint: Pygame'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/General-Purpose/python.md
 - path: Coding/Applications/Game-Dev/Library-Based/README.md
   id: coding.applications.game-dev.library-based
   title: Game dengan Library
@@ -137,6 +609,26 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Mobile-Apps/Cross-Platform/Flutter.md
+  id: coding.applications.mobile-apps.cross-platform.flutter
+  title: 'Blueprint: Flutter Mobile'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Mobile-and-Desktop/Flutter.md
+  - Coding/Languages/Mobile-Specific/dart.md
+- path: Coding/Applications/Mobile-Apps/Cross-Platform/KMP.md
+  id: coding.applications.mobile-apps.cross-platform.kmp
+  title: 'Blueprint: Kotlin Multiplatform'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Mobile-and-Desktop/KMP.md
+  - Coding/Languages/Mobile-Specific/kotlin.md
 - path: Coding/Applications/Mobile-Apps/Cross-Platform/README.md
   id: coding.applications.mobile-apps.cross-platform
   title: Mobile Cross-Platform
@@ -145,6 +637,50 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Mobile-Apps/Cross-Platform/React-Native.md
+  id: coding.applications.mobile-apps.cross-platform.react-native
+  title: 'Blueprint: React Native'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Mobile-and-Desktop/React-Native.md
+  - Coding/Frameworks/Frontend-Web/React.md
+  - Coding/Languages/Web-Core/typescript.md
+- path: Coding/Applications/Mobile-Apps/Hybrid-Web/Capacitor.md
+  id: coding.applications.mobile-apps.hybrid-web.capacitor
+  title: 'Blueprint: Capacitor'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Frontend-Web/React.md
+  - Coding/Languages/Web-Core/typescript.md
+  - Coding/Languages/Web-Core/html.md
+- path: Coding/Applications/Mobile-Apps/Hybrid-Web/Ionic.md
+  id: coding.applications.mobile-apps.hybrid-web.ionic
+  title: 'Blueprint: Ionic Framework'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Frontend-Web/Angular.md
+  - Coding/Frameworks/Frontend-Web/React.md
+  - Coding/Frameworks/Frontend-Web/Vue.md
+- path: Coding/Applications/Mobile-Apps/Hybrid-Web/PWA.md
+  id: coding.applications.mobile-apps.hybrid-web.pwa
+  title: 'Blueprint: Progressive Web App (PWA)'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/Web-Core/html.md
+  - Coding/Languages/Web-Core/javascript.md
+  - Coding/Frameworks/Frontend-Web/Astro.md
 - path: Coding/Applications/Mobile-Apps/Hybrid-Web/README.md
   id: coding.applications.mobile-apps.hybrid-web
   title: Mobile Hybrid Web
@@ -153,6 +689,45 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Mobile-Apps/Native/Android/Java.md
+  id: coding.applications.mobile-apps.native.android.java
+  title: 'Blueprint: Android Java'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/General-Purpose/java.md
+  - Coding/Languages/Mobile-Specific/kotlin.md
+- path: Coding/Applications/Mobile-Apps/Native/Android/Jetpack-Compose.md
+  id: coding.applications.mobile-apps.native.android.jetpack-compose
+  title: 'Blueprint: Android Jetpack Compose'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/Mobile-Specific/kotlin.md
+  - Coding/Languages/General-Purpose/java.md
+- path: Coding/Applications/Mobile-Apps/Native/Android/Kotlin.md
+  id: coding.applications.mobile-apps.native.android.kotlin
+  title: 'Blueprint: Android Kotlin'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/Mobile-Specific/kotlin.md
+  - Coding/Languages/General-Purpose/java.md
+- path: Coding/Applications/Mobile-Apps/Native/Android/README.md
+  id: coding.applications.mobile-apps.native.android
+  title: Mobile Native Android
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Applications/Mobile-Apps/Native/README.md
 - path: Coding/Applications/Mobile-Apps/Native/README.md
   id: coding.applications.mobile-apps.native
   title: Mobile Native
@@ -161,6 +736,43 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Mobile-Apps/Native/iOS/Objective-C.md
+  id: coding.applications.mobile-apps.native.ios.objective-c
+  title: 'Blueprint: iOS Objective-C'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/General-Purpose/c.md
+  - Coding/Languages/Mobile-Specific/swift.md
+- path: Coding/Applications/Mobile-Apps/Native/iOS/README.md
+  id: coding.applications.mobile-apps.native.ios
+  title: Mobile Native iOS
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Applications/Mobile-Apps/Native/README.md
+- path: Coding/Applications/Mobile-Apps/Native/iOS/Swift.md
+  id: coding.applications.mobile-apps.native.ios.swift
+  title: 'Blueprint: iOS Swift'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/Mobile-Specific/swift.md
+- path: Coding/Applications/Mobile-Apps/Native/iOS/SwiftUI.md
+  id: coding.applications.mobile-apps.native.ios.swiftui
+  title: 'Blueprint: iOS SwiftUI'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/Mobile-Specific/swift.md
 - path: Coding/Applications/README.md
   id: coding.applications.readme
   title: Applications — Index
@@ -177,6 +789,50 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Tools-CLI/Browser-Extensions.md
+  id: coding.applications.tools-cli.browser-extensions
+  title: Blueprint Browser Extensions
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Security/Application-Security/options-catalog.md
+  - Coding/Tech-Stack/Security/Dependency-Audit/options-catalog.md
+  - Coding/Tech-Stack/Quality/Test-Frameworks/options-catalog.md
+- path: Coding/Applications/Tools-CLI/CLI-Apps.md
+  id: coding.applications.tools-cli.cli-apps
+  title: Blueprint CLI Apps
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Infrastructure/DevOps-and-CICD/options-catalog.md
+  - Coding/Tech-Stack/Quality/Test-Frameworks/options-catalog.md
+  - Coding/Tech-Stack/Security/Dependency-Audit/options-catalog.md
+- path: Coding/Applications/Tools-CLI/Editor-Plugins.md
+  id: coding.applications.tools-cli.editor-plugins
+  title: Blueprint Editor Plugins
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Security/Dependency-Audit/options-catalog.md
+  - Coding/Tech-Stack/Quality/Test-Frameworks/options-catalog.md
+  - Coding/Tech-Stack/Infrastructure/DevOps-and-CICD/options-catalog.md
+- path: Coding/Applications/Tools-CLI/Libraries-Packages.md
+  id: coding.applications.tools-cli.libraries-packages
+  title: Blueprint Libraries dan Packages
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Tech-Stack/Security/Dependency-Audit/options-catalog.md
+  - Coding/Tech-Stack/Quality/Test-Frameworks/options-catalog.md
+  - Coding/Tech-Stack/Infrastructure/DevOps-and-CICD/options-catalog.md
 - path: Coding/Applications/Tools-CLI/README.md
   id: coding.applications.tools-cli
   title: Tools dan CLI
@@ -185,6 +841,16 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Web-Apps/Multi-File-Project/Framework-Based/Angular.md
+  id: coding.applications.web-apps.multi-file-project.framework-based.angular
+  title: 'Blueprint: Angular SPA'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Frontend-Web/Angular.md
+  - Coding/Languages/Web-Core/typescript.md
 - path: Coding/Applications/Web-Apps/Multi-File-Project/Framework-Based/README.md
   id: coding.applications.web-apps.multi-file-project.framework-based
   title: Web dengan Framework (SPA)
@@ -193,6 +859,72 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Web-Apps/Multi-File-Project/Framework-Based/React.md
+  id: coding.applications.web-apps.multi-file-project.framework-based.react
+  title: 'Blueprint: React SPA'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Frontend-Web/React.md
+  - Coding/Languages/Web-Core/typescript.md
+  - Coding/Languages/Web-Core/javascript.md
+- path: Coding/Applications/Web-Apps/Multi-File-Project/Framework-Based/Svelte.md
+  id: coding.applications.web-apps.multi-file-project.framework-based.svelte
+  title: 'Blueprint: Svelte SPA'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Frontend-Web/Svelte.md
+  - Coding/Languages/Web-Core/typescript.md
+  - Coding/Languages/Web-Core/javascript.md
+- path: Coding/Applications/Web-Apps/Multi-File-Project/Framework-Based/Vue.md
+  id: coding.applications.web-apps.multi-file-project.framework-based.vue
+  title: 'Blueprint: Vue SPA'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Frontend-Web/Vue.md
+  - Coding/Languages/Web-Core/typescript.md
+  - Coding/Languages/Web-Core/javascript.md
+- path: Coding/Applications/Web-Apps/Multi-File-Project/Meta-Framework/Astro.md
+  id: coding.applications.web-apps.multi-file-project.meta-framework.astro
+  title: 'Blueprint: Astro'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Frontend-Web/Astro.md
+  - Coding/Languages/Web-Core/html.md
+  - Coding/Languages/Web-Core/typescript.md
+- path: Coding/Applications/Web-Apps/Multi-File-Project/Meta-Framework/Next.js.md
+  id: coding.applications.web-apps.multi-file-project.meta-framework.next-js
+  title: 'Blueprint: Next.js'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Frontend-Web/Next.js.md
+  - Coding/Frameworks/Frontend-Web/React.md
+  - Coding/Languages/Web-Core/typescript.md
+- path: Coding/Applications/Web-Apps/Multi-File-Project/Meta-Framework/Nuxt.md
+  id: coding.applications.web-apps.multi-file-project.meta-framework.nuxt
+  title: 'Blueprint: Nuxt'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Frontend-Web/Nuxt.md
+  - Coding/Frameworks/Frontend-Web/Vue.md
+  - Coding/Languages/Web-Core/typescript.md
 - path: Coding/Applications/Web-Apps/Multi-File-Project/Meta-Framework/README.md
   id: coding.applications.web-apps.multi-file-project.meta-framework
   title: Web dengan Meta-Framework
@@ -201,6 +933,17 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Web-Apps/Multi-File-Project/Meta-Framework/SvelteKit.md
+  id: coding.applications.web-apps.multi-file-project.meta-framework.sveltekit
+  title: 'Blueprint: SvelteKit'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Frontend-Web/SvelteKit.md
+  - Coding/Frameworks/Frontend-Web/Svelte.md
+  - Coding/Languages/Web-Core/typescript.md
 - path: Coding/Applications/Web-Apps/Multi-File-Project/Vanilla/README.md
   id: coding.applications.web-apps.multi-file-project.vanilla
   title: Web Multi-File Vanilla
@@ -209,6 +952,28 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Web-Apps/Multi-File-Project/Vanilla/Vanilla-JS.md
+  id: coding.applications.web-apps.multi-file-project.vanilla.vanilla-js
+  title: 'Blueprint: Vanilla JS Multi-File'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/Web-Core/javascript.md
+  - Coding/Languages/Web-Core/html.md
+  - Coding/Languages/Web-Core/css.md
+- path: Coding/Applications/Web-Apps/Multi-File-Project/Vanilla/Vanilla-TS.md
+  id: coding.applications.web-apps.multi-file-project.vanilla.vanilla-ts
+  title: 'Blueprint: Vanilla TypeScript Multi-File'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/Web-Core/typescript.md
+  - Coding/Languages/Web-Core/javascript.md
+  - Coding/Languages/Web-Core/html.md
 - path: Coding/Applications/Web-Apps/Single-File-App/Component-Based/README.md
   id: coding.applications.web-apps.single-file-app.component-based
   title: Single-File Component App
@@ -217,6 +982,50 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Web-Apps/Single-File-App/Component-Based/jsx.md
+  id: coding.applications.web-apps.single-file-app.component-based.jsx
+  title: 'Blueprint: Single-File JSX'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Frontend-Web/React.md
+  - Coding/Languages/Web-Core/javascript.md
+  - Coding/Languages/Web-Core/html.md
+- path: Coding/Applications/Web-Apps/Single-File-App/Component-Based/svelte.md
+  id: coding.applications.web-apps.single-file-app.component-based.svelte
+  title: 'Blueprint: Single-File Svelte'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Frontend-Web/Svelte.md
+  - Coding/Languages/Web-Core/javascript.md
+  - Coding/Languages/Web-Core/html.md
+- path: Coding/Applications/Web-Apps/Single-File-App/Component-Based/tsx.md
+  id: coding.applications.web-apps.single-file-app.component-based.tsx
+  title: 'Blueprint: Single-File TSX'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Frontend-Web/React.md
+  - Coding/Languages/Web-Core/typescript.md
+  - Coding/Languages/Web-Core/html.md
+- path: Coding/Applications/Web-Apps/Single-File-App/Component-Based/vue.md
+  id: coding.applications.web-apps.single-file-app.component-based.vue
+  title: 'Blueprint: Single-File Vue (SFC)'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Frameworks/Frontend-Web/Vue.md
+  - Coding/Languages/Web-Core/javascript.md
+  - Coding/Languages/Web-Core/html.md
 - path: Coding/Applications/Web-Apps/Single-File-App/Standalone/README.md
   id: coding.applications.web-apps.single-file-app.standalone
   title: Standalone HTML
@@ -225,6 +1034,17 @@ files:
   layer: null
   tags: []
   related: []
+- path: Coding/Applications/Web-Apps/Single-File-App/Standalone/html.md
+  id: coding.applications.web-apps.single-file-app.standalone.html
+  title: 'Blueprint: Single-File HTML'
+  type: blueprint
+  domain: Coding
+  layer: null
+  tags: []
+  related:
+  - Coding/Languages/Web-Core/html.md
+  - Coding/Languages/Web-Core/css.md
+  - Coding/Languages/Web-Core/javascript.md
 - path: Coding/Frameworks/Backend-API/ASP-NET-Core.md
   id: coding.frameworks.backend-api.asp-net-core
   title: ASP-NET-Core
@@ -874,7 +1694,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Tech-Stack/Database/Object-Storage/options-catalog.md
+  - Coding/Tech-Stack/Infrastructure/Server-and-Hosting/options-catalog.md
 - path: Coding/Planning/PRD/NFR/Compatibility.md
   id: coding.planning.prd.nfr.compatibility
   title: Compatibility
@@ -882,7 +1704,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Tech-Stack/Frontend/Build-and-Bundlers/options-catalog.md
+  - Coding/Tech-Stack/Frontend/UI-UX-Design/Design-Tokens-UX/options-catalog.md
 - path: Coding/Planning/PRD/NFR/Compliance.md
   id: coding.planning.prd.nfr.compliance
   title: Compliance
@@ -890,7 +1714,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Tech-Stack/Security/Compliance/options-catalog.md
+  - Coding/Tech-Stack/Security/Dependency-Audit/options-catalog.md
 - path: Coding/Planning/PRD/NFR/Cost-Efficiency.md
   id: coding.planning.prd.nfr.cost-efficiency
   title: Cost-Efficiency
@@ -898,7 +1724,8 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Tech-Stack/Infrastructure/Server-and-Hosting/options-catalog.md
 - path: Coding/Planning/PRD/NFR/Maintainability.md
   id: coding.planning.prd.nfr.maintainability
   title: Maintainability
@@ -906,7 +1733,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Tech-Stack/Quality/Test-Strategy/options-catalog.md
+  - Coding/General/Testing.md
 - path: Coding/Planning/PRD/NFR/Observability.md
   id: coding.planning.prd.nfr.observability
   title: Observability
@@ -914,7 +1743,11 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Tech-Stack/Observability/Logging/options-catalog.md
+  - Coding/Tech-Stack/Observability/Metrics/options-catalog.md
+  - Coding/Tech-Stack/Observability/Tracing/options-catalog.md
+  - Coding/Tech-Stack/Infrastructure/DevOps-and-CICD/options-catalog.md
 - path: Coding/Planning/PRD/NFR/Performance.md
   id: coding.planning.prd.nfr.performance
   title: Performance
@@ -930,7 +1763,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Tech-Stack/Security/Compliance/options-catalog.md
+  - Coding/Planning/PRD/NFR/Compliance.md
 - path: Coding/Planning/PRD/NFR/README.md
   id: coding.planning.prd.nfr.readme
   title: NFR — Index
@@ -962,7 +1797,12 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Tech-Stack/Security/Application-Security/options-catalog.md
+  - Coding/Tech-Stack/Security/Secrets-Management/options-catalog.md
+  - Coding/Tech-Stack/Security/Threat-Modeling/options-catalog.md
+  - Coding/Tech-Stack/Security/Dependency-Audit/options-catalog.md
+  - Coding/Tech-Stack/Backend/Authentication/Auth-Providers-and-SSO/options-catalog.md
 - path: Coding/Planning/PRD/NFR/Usability-UX.md
   id: coding.planning.prd.nfr.usability-ux
   title: Usability-UX
@@ -970,7 +1810,9 @@ files:
   domain: Coding
   layer: null
   tags: []
-  related: []
+  related:
+  - Coding/Tech-Stack/Frontend/UI-UX-Design/Design-Tokens-UX/options-catalog.md
+  - Coding/Tech-Stack/Frontend/UI-UX-Design/Design-Tools/options-catalog.md
 - path: Coding/Planning/PRD/Problem-Statement/Overview.md
   id: coding.planning.prd.problem-statement.overview
   title: Overview
@@ -1427,9 +2269,41 @@ files:
   layer: security
   tags: []
   related: []
+- path: Data/AI-Agents/API-Integration.md
+  id: data.ai-agents.api-integration
+  title: Integrasi API
+  type: reference
+  domain: Data
+  layer: null
+  tags: []
+  related: []
 - path: Data/AI-Agents/README.md
   id: data.ai-agents.readme
   title: Agen AI
+  type: reference
+  domain: Data
+  layer: null
+  tags: []
+  related: []
+- path: Data/AI-Agents/Workflow-Automation.md
+  id: data.ai-agents.workflow-automation
+  title: Otomasi Alur Kerja
+  type: reference
+  domain: Data
+  layer: null
+  tags: []
+  related: []
+- path: Data/Data-Processing/Data-Visualization.md
+  id: data.data-processing.data-visualization
+  title: Visualisasi Data
+  type: reference
+  domain: Data
+  layer: null
+  tags: []
+  related: []
+- path: Data/Data-Processing/Information-Extraction.md
+  id: data.data-processing.information-extraction
+  title: Ekstraksi Informasi
   type: reference
   domain: Data
   layer: null
@@ -1443,10 +2317,34 @@ files:
   layer: null
   tags: []
   related: []
+- path: Data/Data-Processing/Structured-CSV.md
+  id: data.data-processing.structured-csv
+  title: Data Terstruktur dan CSV
+  type: reference
+  domain: Data
+  layer: null
+  tags: []
+  related: []
 - path: Data/README.md
   id: data.readme
   title: Data
   type: readme
+  domain: Data
+  layer: null
+  tags: []
+  related: []
+- path: Data/Reasoning-Education/Academic-Research.md
+  id: data.reasoning-education.academic-research
+  title: Riset Akademik
+  type: reference
+  domain: Data
+  layer: null
+  tags: []
+  related: []
+- path: Data/Reasoning-Education/Math-Logic.md
+  id: data.reasoning-education.math-logic
+  title: Matematika dan Logika
+  type: reference
   domain: Data
   layer: null
   tags: []
@@ -1459,9 +2357,41 @@ files:
   layer: null
   tags: []
   related: []
+- path: Data/Reasoning-Education/Tutoring-Quiz.md
+  id: data.reasoning-education.tutoring-quiz
+  title: Bimbingan dan Kuis
+  type: reference
+  domain: Data
+  layer: null
+  tags: []
+  related: []
+- path: Image/Editing-Manipulation/Inpainting-Outpainting.md
+  id: image.editing-manipulation.inpainting-outpainting
+  title: Inpainting dan Outpainting
+  type: reference
+  domain: Image
+  layer: null
+  tags: []
+  related: []
 - path: Image/Editing-Manipulation/README.md
   id: image.editing-manipulation.readme
   title: Penyuntingan dan Manipulasi Gambar
+  type: reference
+  domain: Image
+  layer: null
+  tags: []
+  related: []
+- path: Image/Editing-Manipulation/Style-Transfer.md
+  id: image.editing-manipulation.style-transfer
+  title: Transfer Gaya
+  type: reference
+  domain: Image
+  layer: null
+  tags: []
+  related: []
+- path: Image/Editing-Manipulation/Upscaling.md
+  id: image.editing-manipulation.upscaling
+  title: Peningkatan Resolusi
   type: reference
   domain: Image
   layer: null
@@ -1475,6 +2405,30 @@ files:
   layer: null
   tags: []
   related: []
+- path: Image/Text-to-Image/Digital-Art.md
+  id: image.text-to-image.digital-art
+  title: Seni Digital
+  type: reference
+  domain: Image
+  layer: null
+  tags: []
+  related: []
+- path: Image/Text-to-Image/Illustrations.md
+  id: image.text-to-image.illustrations
+  title: Ilustrasi
+  type: reference
+  domain: Image
+  layer: null
+  tags: []
+  related: []
+- path: Image/Text-to-Image/Photorealistic.md
+  id: image.text-to-image.photorealistic
+  title: Gambar Fotorealistis
+  type: reference
+  domain: Image
+  layer: null
+  tags: []
+  related: []
 - path: Image/Text-to-Image/README.md
   id: image.text-to-image.readme
   title: Teks ke Gambar
@@ -1483,9 +2437,33 @@ files:
   layer: null
   tags: []
   related: []
+- path: Image/UI-UX-Design/Design-Assets.md
+  id: image.ui-ux-design.design-assets
+  title: Aset Desain
+  type: reference
+  domain: Image
+  layer: null
+  tags: []
+  related: []
+- path: Image/UI-UX-Design/Mockups.md
+  id: image.ui-ux-design.mockups
+  title: Mockup
+  type: reference
+  domain: Image
+  layer: null
+  tags: []
+  related: []
 - path: Image/UI-UX-Design/README.md
   id: image.ui-ux-design.readme
   title: Desain UI/UX
+  type: reference
+  domain: Image
+  layer: null
+  tags: []
+  related: []
+- path: Image/UI-UX-Design/Wireframes.md
+  id: image.ui-ux-design.wireframes
+  title: Wireframe
   type: reference
   domain: Image
   layer: null
@@ -1627,9 +2605,25 @@ files:
   layer: null
   tags: []
   related: []
+- path: Video/Digital-Avatar/AI-Presenters.md
+  id: video.digital-avatar.ai-presenters
+  title: Presenter AI
+  type: reference
+  domain: Video
+  layer: null
+  tags: []
+  related: []
 - path: Video/Digital-Avatar/README.md
   id: video.digital-avatar.readme
   title: Avatar Digital
+  type: reference
+  domain: Video
+  layer: null
+  tags: []
+  related: []
+- path: Video/Digital-Avatar/Talking-Head.md
+  id: video.digital-avatar.talking-head
+  title: Kepala Berbicara
   type: reference
   domain: Video
   layer: null
@@ -1643,9 +2637,41 @@ files:
   layer: null
   tags: []
   related: []
+- path: Video/Text-to-Video/Cinematics.md
+  id: video.text-to-video.cinematics
+  title: Sinematik
+  type: reference
+  domain: Video
+  layer: null
+  tags: []
+  related: []
 - path: Video/Text-to-Video/README.md
   id: video.text-to-video.readme
   title: Teks ke Video
+  type: reference
+  domain: Video
+  layer: null
+  tags: []
+  related: []
+- path: Video/Text-to-Video/Short-Clips.md
+  id: video.text-to-video.short-clips
+  title: Klip Pendek
+  type: reference
+  domain: Video
+  layer: null
+  tags: []
+  related: []
+- path: Video/Video-Editing/Auto-Cut.md
+  id: video.video-editing.auto-cut
+  title: Potong Otomatis
+  type: reference
+  domain: Video
+  layer: null
+  tags: []
+  related: []
+- path: Video/Video-Editing/Effects-Captions.md
+  id: video.video-editing.effects-captions
+  title: Efek dan Takarir
   type: reference
   domain: Video
   layer: null

@@ -47,3 +47,10 @@ tool/
 - [ ] Aksi destruktif butuh konfirmasi atau --yes.
 - [ ] Teruji di OS target.
 - [ ] Instalasi bersih terverifikasi.
+
+## Daftar Blueprint
+
+- [CLI-Apps](CLI-Apps.md): Aplikasi baris perintah
+- [Browser-Extensions](Browser-Extensions.md): Ekstensi browser (Manifest V3)
+- [Editor-Plugins](Editor-Plugins.md): Plugin editor
+- [Libraries-Packages](Libraries-Packages.md): Library dan paket

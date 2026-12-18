@@ -49,3 +49,9 @@ automation/
 - [ ] Timeout terpasang.
 - [ ] Secret dari environment, bukan di kode.
 - [ ] Ada cara mematikan job.
+
+## Daftar Blueprint
+
+- [Bots](Bots.md): Bot platform chat
+- [Scrapers](Scrapers.md): Pengambilan data web
+- [Scripts](Scripts.md): Skrip tugas berulang

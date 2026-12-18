@@ -55,3 +55,8 @@ Daftar disusun Desember 2026; layanan AI cepat berubah, jadi cek status di situs
 - Beri label video buatan AI
 - Jangan menghapus tanda air atau metadata asal
 - Periksa hak pakai komersial
+
+## Daftar Panduan
+
+- [Short Clips](Short-Clips.md): Klip video singkat dari teks atau gambar
+- [Cinematics](Cinematics.md): Adegan bergaya film

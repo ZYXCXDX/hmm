@@ -48,3 +48,8 @@ site/
 - [ ] Gambar terkompresi dengan alt.
 - [ ] Meta title dan description ada.
 - [ ] Tidak ada error console.
+
+## Blueprint Detail
+
+- [Vanilla JS Multi-File](Vanilla-JS.md)
+- [Vanilla TypeScript Multi-File](Vanilla-TS.md)

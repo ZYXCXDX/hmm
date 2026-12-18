@@ -45,3 +45,7 @@ app.html
 - [ ] Input pengguna tidak dirender lewat innerHTML.
 - [ ] Teruji di desktop dan HP.
 - [ ] Versi tertulis di footer atau komentar.
+
+## Blueprint Detail
+
+- [Single-File HTML](html.md)

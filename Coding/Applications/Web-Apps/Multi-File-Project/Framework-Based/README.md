@@ -48,3 +48,10 @@ tests/
 - [ ] Rewrite route SPA di hosting.
 - [ ] Tidak ada secret di client.
 - [ ] Error monitoring aktif.
+
+## Blueprint Detail
+
+- [React SPA](React.md)
+- [Vue SPA](Vue.md)
+- [Svelte SPA](Svelte.md)
+- [Angular SPA](Angular.md)
